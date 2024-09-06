@@ -5,3 +5,5 @@
 ## Building a Team for Incident Response 
 ## Reporting and Analytics 
 ## Using the Resource Library 
+## Manage Users, User Roles and User Groups 
+## 
