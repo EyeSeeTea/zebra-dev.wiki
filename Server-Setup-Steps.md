@@ -1,5 +1,8 @@
 From an app point of view, the following steps need to be run on server instance. 
-__Note : This steps should be done after the DHIS and metadata setup is done.
+
+***
+
+Note : This steps should be done after the DHIS and metadata setup is done.
 
 # Setup metadata sync 
 ### Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra instance. 
@@ -24,3 +27,7 @@ DHIS Configurations
 continuous analytics
 default starting page
 Testing
+
+***
+
+***
