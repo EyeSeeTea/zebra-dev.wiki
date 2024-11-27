@@ -4,7 +4,7 @@ From an app point of view, the following steps need to be run on server instance
 Note : These steps should be done after the DHIS and metadata setup is done.
 
 # 1. Setup metadata sync 
-Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra instance. 
+Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra instance. Install latest metadata sync app in EIDSR instance. Download the installation zip [metadata-synchronization.zip](https://github.com/EyeSeeTea/metadata-synchronization/releases/download/v2.20.0/metadata-synchronization.zip) (or whichever is the latest release)
 
 The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in Zebra instance. 
 
@@ -14,11 +14,38 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 > Add "https://metadata.eyeseetea.com" to the CORS whitelist
 > ![Screenshot 2024-11-27 at 10 44 58 AM](https://github.com/user-attachments/assets/1f7f1fc5-27c1-43bd-99aa-18b5f0912453)
 
-### Add instance settings
+2. Add instance settings
+> In the EIDSR Instance, go to Metadata Sync app
+> Go to "Instance Settings" 
+> Add new instance
+> Add Zebra instance settings. The following is the example for dev instance setup. Change the URL and credentials to UAT/Prod accordingly.
+> ![Screenshot 2024-11-27 at 10 53 23 AM](https://github.com/user-attachments/assets/38404be5-2a98-4d3d-9e03-b454433e3219)
 
 
-Metadata mapping for EBS and IBS program
-Rule creation
+3. Add instance settings
+> In the EIDSR Instance, go to Metadata Sync app
+> Go to "Instance Settings" 
+> Select Zebra Instance and click on "Metadata Mapping"
+> You can manually map each program, program stage, TEA, Data Element, Option from EIDSR to Zebra OR
+> The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization/mappings-<Id>) and replace the json.
+> [metadata-mappings.json](https://github.com/user-attachments/files/17929561/metadata-mappings.json)
+
+
+4. Create a Sync rule
+> In the EIDSR Instance, go to Metadata Sync app
+> Go to Events Sync --> Sync Rules 
+> Add new sync rule
+> Fill in the steps of sync rule to sync EBS and IBS tracker programs. Refer to following sync rule in dev : https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/sync-rules/events/edit/x3N2xyDt804
+
+
+
+
+
+
+
+
+
+
 Scheduler setup
 Scheduler script setup
 Maps:
