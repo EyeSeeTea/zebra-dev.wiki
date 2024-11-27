@@ -97,7 +97,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 
 4. Make sure in datastore we have inside zebra:
-* key `maps-config`: where we need the corresponding `mapId` for each map page, the `programId` and `programNanme` (the code), the start date if there is no duration filter applied (it will go from this start date to current date), and the timeFiled which is used to know which field to target when filtering by duration.
+* key `maps-config`: where we need the corresponding `mapId` for each map page, the `programId` and `programName` (the code), the start date if there is no duration filter applied (it will go from this start date to current date), and the timeFiled which is used to know which field to target when filtering by duration.
 
 ```
 {
