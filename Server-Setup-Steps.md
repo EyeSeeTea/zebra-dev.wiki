@@ -140,6 +140,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
   },
 ...
 ]
+```
 
 * key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
 
