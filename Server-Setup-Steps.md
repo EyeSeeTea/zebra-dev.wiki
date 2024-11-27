@@ -61,10 +61,15 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
 
 > git clone git@github.com:EyeSeeTea/zebra-dev.git
+
 > cd zebra-dev
+
 > yarn install
+
 > copy .env file attached to zebra-dev folder
+
 > yarn script-map-outbreak-to-alerts 
+
 
 
 
