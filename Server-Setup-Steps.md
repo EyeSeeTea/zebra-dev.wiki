@@ -82,8 +82,11 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 # 4. DHIS Configurations
 > Install Zebra App
+
 > Setup continuous analytics every 5 mins
+
 > Setup default starting page as Zebra app.
+
 
 
 # 5. Testing
