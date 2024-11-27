@@ -66,7 +66,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > yarn install
 
-> copy .env file attached to zebra-dev folder
+> copy .env file with zebra credentials to zebra-dev folder
 
 > yarn script-map-outbreak-to-alerts 
 
