@@ -74,11 +74,113 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 
 # 3. Maps
-> Custom maps app
-> Legend creation
+
+1. Make sure that the org units have the geometry imported as well
+
+2. Import or create the legend needed for Dashboard and Event Tracker page maps
+> RTSL_ZEB_LEG_DASHBOARD_ACTIVE_VERIFIED
+
+> RTSL_ZEB_LEG_EVENT_TRACKER_CASES
+
+3. Import maps or create in Maps app (not custom) the maps needed:
+> Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
+
+![image](https://github.com/user-attachments/assets/a456f8b0-55b7-4b90-bb2e-84880d4ce195)
+![image](https://github.com/user-attachments/assets/4e21f555-4fa5-475e-8ef2-f29600b39c20)
+![image](https://github.com/user-attachments/assets/debd164e-e1bd-4780-8dab-36ba51d88e22)
+
+> Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
+
+![image](https://github.com/user-attachments/assets/840b3d83-e1b1-45ea-a596-098a1b0986b8)
+![image](https://github.com/user-attachments/assets/aba6f882-dac9-4376-8187-c203284cc5dc)
+![image](https://github.com/user-attachments/assets/a31dd597-b98c-4e61-a306-e5910e6c13e9)
 
 
+4. Make sure in datastore we have inside zebra:
+* key `maps-config`: where we need the corresponding `mapId` for each map page, the `programId` and `programNanme` (the code), the start date if there is no duration filter applied (it will go from this start date to current date), and the timeFiled which is used to know which field to target when filtering by duration.
 
+```
+{
+  "dashboard": {
+    "currentPage": "DASHBOARD",
+    "mapId": "",
+    "programId": "",
+    "programName": "",
+    "startDate": "2000-01-01",
+    "timeField": "ENROLLMENT_DATE"
+  },
+  "event_tracker": {
+    "currentPage": "EVENT_TRACKER",
+    "mapId": "",
+    "programId": "",
+    "programName": "",
+    "startDate": "2000-01-01",
+    "timeField": "EVENT_DATE"
+  }
+}
+```
+
+* key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+
+```
+[
+  {
+    "disease": "ALL",
+    "hazardType": "ALL",
+    "id": "",
+    "incidentStatus": "ALL",
+    "name": "Number of active verified"
+  },
+  {
+    "disease": "ALL",
+    "hazardType": "ALL",
+    "id": "",
+    "incidentStatus": "Watch",
+    "name": "Number of active verified - Watch"
+  },
+...
+]
+
+* key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+
+```
+[
+  {
+    "disease": "ALL",
+    "hazardType": "ALL",
+    "id": "",
+    "incidentStatus": "ALL",
+    "name": "Number of Cases"
+  },
+  {
+    "disease": "RTSL_ZEB_OS_DISEASE_ACUTE_RESPIRATORY",
+    "hazardType": null,
+    "id": "",
+    "incidentStatus": null,
+    "name": "Number of Cases - Acute respiratory"
+  }
+...
+]
+```
+
+5. Now for Custom Maps app: 
+
+> The repository is https://github.com/EyeSeeTea/maps-app 
+
+:warning: The Custom Maps App (core app) of Zebra instance has version 1.23.16, hence in the repo there is a branch version-1.23.16 to work with this version. From this version branch there is a branch called [version-1.23.16-zebra](https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra) that is the one used in ZEBRA project to build Zebra custom DHIS2 Maps App, so this branch never has to be removed or merged
+
+> Make sure to merge all PRs to have all the features you need for maps-app into `version-1.23.16-zebra` branch
+
+> Build in this branch the app:
+
+1. Add in package.json in build script the corresponding `DHIS2_BASE_URL` and save
+2. run `yarn install`
+3. run `yarn build`
+4. You will get the `zebra-custom-maps-app.zip` 
+
+> Remove old verion in the instance and install `zebra-custom-maps-app.zip` (sometimes after this, you have to empty cache and hard reload in browser)
+
+> Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one.
 
 # 4. DHIS Configurations
 > Install Zebra App
