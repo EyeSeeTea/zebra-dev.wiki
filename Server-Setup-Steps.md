@@ -24,10 +24,15 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 
 3. Add instance settings
 > In the EIDSR Instance, go to Metadata Sync app
+
 > Go to "Instance Settings" 
+
 > Select Zebra Instance and click on "Metadata Mapping"
+
 > You can manually map each program, program stage, TEA, Data Element, Option from EIDSR to Zebra OR
+
 > The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization/mappings-<Id>) and replace the json.
+
 > [metadata-mappings.json](https://github.com/user-attachments/files/17929561/metadata-mappings.json)
 
 
@@ -40,15 +45,21 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 
 5. Setup metadata sync Scheduler
 > Download metadata-synchronization-server.zip from https://cloud.eyeseetea.com/index.php/s/X8i4mL2N4PtftiW
+
 > Unzip metadata-synchronization-server.zip
+
 > cd metadata-synchronization-server
+
 > Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/bHzWwjrPTHSm7cM to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url and credentials.
+
 > node index.js -c app-config.json
+
 > We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
 
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
+
 > git clone git@github.com:EyeSeeTea/zebra-dev.git
 > cd zebra-dev
 > yarn install
