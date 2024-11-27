@@ -8,11 +8,11 @@ Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra ins
 
 The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in Zebra instance. 
 
-1. Instance white listing : The Zebra instance should be added to whitelist in the EIDSR instance.
-> > In the EIDSR Instance, go to system settings app
-> > Go to "Access" menu on left nav bar
-> > Add "https://metadata.eyeseetea.com" to the CORS whitelist
-> > ![Screenshot 2024-11-27 at 10 44 58 AM](https://github.com/user-attachments/assets/1f7f1fc5-27c1-43bd-99aa-18b5f0912453)
+1. Instance white listing 
+> In the EIDSR Instance, go to system settings app
+> Go to "Access" menu on left nav bar
+> Add "https://metadata.eyeseetea.com" to the CORS whitelist
+> ![Screenshot 2024-11-27 at 10 44 58 AM](https://github.com/user-attachments/assets/1f7f1fc5-27c1-43bd-99aa-18b5f0912453)
 
 ### Add instance settings
 
