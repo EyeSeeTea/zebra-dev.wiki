@@ -70,6 +70,8 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > yarn script-map-outbreak-to-alerts 
 
+> Once the script works, this needs to be run every 2 hours on the server by setting up a cron job.  
+
 
 
 
