@@ -38,24 +38,37 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 > Fill in the steps of sync rule to sync EBS and IBS tracker programs. Refer to following sync rule in dev : https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/sync-rules/events/edit/x3N2xyDt804
 
 
+5. Setup metadata sync Scheduler
+> Download metadata-synchronization-server.zip from https://cloud.eyeseetea.com/index.php/s/X8i4mL2N4PtftiW
+> Unzip metadata-synchronization-server.zip
+> cd metadata-synchronization-server
+> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/bHzWwjrPTHSm7cM to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url and credentials.
+> node index.js -c app-config.json
+> We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
+
+
+# 2. Mapping Scheduler script setup
+Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
+> git clone git@github.com:EyeSeeTea/zebra-dev.git
+> cd zebra-dev
+> yarn install
+> copy .env file attached to zebra-dev folder
+> yarn script-map-outbreak-to-alerts 
+
+
+
+# 3. Maps
+> Custom maps app
+> Legend creation
 
 
 
 
+# 4. DHIS Configurations
+> Install Zebra App
+> Setup continuous analytics every 5 mins
+> Setup default starting page as Zebra app.
 
 
+# 5. Testing
 
-
-Scheduler setup
-Scheduler script setup
-Maps:
-Custom map
-Legends
-DHIS Configurations
-continuous analytics
-default starting page
-Testing
-
-***
-
-***
