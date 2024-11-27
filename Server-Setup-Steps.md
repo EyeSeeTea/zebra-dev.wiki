@@ -77,12 +77,12 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 1. Make sure that the org units have the geometry imported as well
 
-2. Import or create the legend needed for Dashboard and Event Tracker page maps
+2. Import or create if not available the legend needed for Dashboard and Event Tracker page maps
 > RTSL_ZEB_LEG_DASHBOARD_ACTIVE_VERIFIED
 
 > RTSL_ZEB_LEG_EVENT_TRACKER_CASES
 
-3. Import maps or create in Maps app (not custom) the maps needed:
+3. Import maps or create if not available in Maps app (not custom) the maps needed:
 > Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
 
 ![image](https://github.com/user-attachments/assets/a456f8b0-55b7-4b90-bb2e-84880d4ce195)
