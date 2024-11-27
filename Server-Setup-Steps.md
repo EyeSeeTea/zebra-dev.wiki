@@ -44,13 +44,13 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 
 
 5. Setup metadata sync Scheduler
-> Download metadata-synchronization-server.zip from https://cloud.eyeseetea.com/index.php/s/X8i4mL2N4PtftiW
+> Download metadata-synchronization-server.zip from https://cloud.eyeseetea.com/index.php/s/2sT2HNGjRy64E3W
 
 > Unzip metadata-synchronization-server.zip
 
 > cd metadata-synchronization-server
 
-> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/bHzWwjrPTHSm7cM to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url and credentials.
+> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/JJjZH7EnBRnPFBT to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url and credentials.
 
 > node index.js -c app-config.json
 
