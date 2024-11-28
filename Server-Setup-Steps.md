@@ -122,7 +122,9 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 }
 ```
 
-* key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+* key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup.
+
+[example-active-verified-alerts-program-indicators.json](https://github.com/user-attachments/files/17946347/example-active-verified-alerts-program-indicators.json)
 
 ```
 [
@@ -145,6 +147,9 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 ```
 
 * key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+
+[example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/17946349/example-cases-alerts-program-indicators.json)
+
 
 ```
 [
