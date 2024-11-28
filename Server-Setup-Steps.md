@@ -91,7 +91,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 ![image](https://github.com/user-attachments/assets/4e21f555-4fa5-475e-8ef2-f29600b39c20)
 ![image](https://github.com/user-attachments/assets/debd164e-e1bd-4780-8dab-36ba51d88e22)
 
-> Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
+> Dashboard: # of active verified (RTSL_ZEBRA_ALERTS program)
 
 ![image](https://github.com/user-attachments/assets/840b3d83-e1b1-45ea-a596-098a1b0986b8)
 ![image](https://github.com/user-attachments/assets/aba6f882-dac9-4376-8187-c203284cc5dc)
