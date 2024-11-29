@@ -203,6 +203,14 @@ Here you can find an example without the `id` that you can check in datastore of
 
 > Setup default starting page as Zebra app.
 
+> Charts and Cards setup - ensure the following keys are added to the datastore
+zebra/717-performance-program-indicators - 
+[717-performance-program-indicators.json](https://github.com/user-attachments/files/17958505/717-performance-program-indicators.json)
+active-verified-alerts-program-indicators - 
+[active-verified-alerts-program-indicators.json](https://github.com/user-attachments/files/17958518/active-verified-alerts-program-indicators.json)
+alerts-program-event-tracker-overview-ids - 
+[alerts-program-event-tracker-overview-ids.json](https://github.com/user-attachments/files/17958525/alerts-program-event-tracker-overview-ids.json)
+
 
 
 # 5. Testing
