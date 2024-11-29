@@ -84,7 +84,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > RTSL_ZEB_LEG_EVENT_TRACKER_CASES
 
-3. Import maps or create if not available in Maps app (not custom) the maps needed:
+3. Import maps or create if not available in core Maps app (not custom) the maps needed:
 > Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
 
 ![image](https://github.com/user-attachments/assets/a456f8b0-55b7-4b90-bb2e-84880d4ce195)
@@ -99,7 +99,9 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 
 4. Make sure in datastore we have inside zebra:
-* key `maps-config`: where we need the corresponding `mapId` for each map page, the `programId` and `programName` (the code), the `startDate` if there is no duration filter applied (it will go from this start date to current date), and the `timeFiled` which is used to know which field to target when filtering by duration.
+* key `maps-config`: where we need the corresponding `mapId` for each map page, the `programId` and `programName`, the `startDate` if there is no duration filter applied (it will go from this start date to current date), and the `timeFiled` which is used to know which field to target when filtering by duration.
+
+For checking the mapId go to core Maps app --> File --> Open --> Choose Dashboard or Event tracker map --> check in the URL the Id. `programId` will be the id of program RTSL_ZEBRA_ALERTS and `programName` has to be directly RTSL_ZEBRA_ALERTS (or the corresponding code of RTSL_ZEBRA_ALERTS in the instance)
 
 ```
 {
@@ -107,7 +109,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
     "currentPage": "DASHBOARD",
     "mapId": "",
     "programId": "",
-    "programName": "",
+    "programName": "RTSL_ZEBRA_ALERTS",
     "startDate": "2000-01-01",
     "timeField": "ENROLLMENT_DATE"
   },
@@ -115,7 +117,7 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
     "currentPage": "EVENT_TRACKER",
     "mapId": "",
     "programId": "",
-    "programName": "",
+    "programName": "RTSL_ZEBRA_ALERTS",
     "startDate": "2000-01-01",
     "timeField": "EVENT_DATE"
   }
@@ -123,6 +125,8 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 ```
 
 * key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup.
+
+Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
 
 [example-active-verified-alerts-program-indicators.json](https://github.com/user-attachments/files/17946347/example-active-verified-alerts-program-indicators.json)
 
@@ -147,6 +151,8 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 ```
 
 * key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+
+Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
 
 [example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/17946349/example-cases-alerts-program-indicators.json)
 
@@ -186,9 +192,9 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 3. run `yarn build`
 4. You will get the `zebra-custom-maps-app.zip` 
 
-> Remove old verion in the instance and install `zebra-custom-maps-app.zip` (sometimes after this, you have to empty cache and hard reload in browser)
+> **Remove old verion in the instance and install `zebra-custom-maps-app.zip` (sometimes after this, you have to empty cache and hard reload in browser)**
 
-> Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one.
+> Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one. Also check all datastore configurations are ok.
 
 # 4. DHIS Configurations
 > Install Zebra App
