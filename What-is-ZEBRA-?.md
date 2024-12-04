@@ -5,12 +5,4 @@ The Zambia National Public Health Institute (ZNPHI) has successfully implemented
 The below diagram describes the high level design and flow of data between the ZNPHI ecosystem. 
 <img width="1384" alt="image" src="https://github.com/user-attachments/assets/b3339ea2-6c9d-4bb1-8881-39bd97b3a958">
 
-### Creating an Event 
 
-### Adding a Risk Assessment for an Event 
-### Creating an Incident Action Plan 
-### Building a Team for Incident Response 
-### Reporting and Analytics 
-### Using the Resource Library 
-### Manage Users, User Roles and User Groups 
-### ## 
