@@ -32,15 +32,14 @@ For example : `src/data/repositories/consts/DiseaseOutbreakConstants.ts` contain
 ## Presentation Layer
 This layer is the UI Layer in **src/webapp** folder, it contains the React components, pages, hooks and contexts. 
 The components available in the project are : 
-### Side Menu
-![342754167-fe467745-6a42-4ed7-bb9b-94aeded857f3](https://github.com/user-attachments/assets/df40c2e9-05a5-46ab-9542-0f6bd260d850)
-### Forms
-![342754716-b2bfa6cd-a9c9-420f-bc14-613382ae04dc](https://github.com/user-attachments/assets/4fb4367e-e2ec-42e9-8aeb-8eb40fbdfa49)
-### Selector, Text Area, Cards, Search Bar, User Detail Pop-up, 
-![342753891-c8938d8b-1083-4aae-ae92-9d182c37f097](https://github.com/user-attachments/assets/31dc3b7a-f27d-4b5e-a86f-1f0d505d32be)
+
+### Selector, Text Area, Cards, Search Bar 
 ![342753885-f4f2ffd9-b087-4ae4-8149-5612525d192c](https://github.com/user-attachments/assets/463adf07-f676-4ec5-8f1a-7d9af89e6a44)
 ### Buttons, Input Fields
 ![342753882-4bcd4301-d40d-4eac-84cf-f8a6fbacd575](https://github.com/user-attachments/assets/f150bae3-b588-4b4c-b06e-6cae367a7cae)
-![344090254-60acb927-4347-42cd-846f-fffa7582cc73](https://github.com/user-attachments/assets/dcc66802-3643-442b-8a34-8443a912a8b4)
+### Forms
+![342754716-b2bfa6cd-a9c9-420f-bc14-613382ae04dc](https://github.com/user-attachments/assets/4fb4367e-e2ec-42e9-8aeb-8eb40fbdfa49)
+### Side Menu
+![342754167-fe467745-6a42-4ed7-bb9b-94aeded857f3](https://github.com/user-attachments/assets/df40c2e9-05a5-46ab-9542-0f6bd260d850)
 
 
