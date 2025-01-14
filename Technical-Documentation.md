@@ -109,3 +109,7 @@ PR: https://github.com/EyeSeeTea/maps-app/pull/2
 * 1 program indicator sum of number of probable cases per hazard type(event type): total = # hazard types
 
 
+# Cards and Performance Metrics
+The data for cards and performance metrics in the app are implemented as Indicators in DHIS. 
+Each card and Performance metric has a corresponding indicator and this data is fetched based on the filters applied and displayed within the app.
+The details of this indicator mapping can be found in this document : https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing
