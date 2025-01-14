@@ -52,5 +52,60 @@ EIDSR has the data for EBS and IBS programs at Health Facility, District and Pro
 2. The **00 Alert Notification -Tracker (xDsAFnQMmeU)** Tracker Program is mapped to **RTSL_ZEBRA_ALERTS(MQtbs8UkBxy)**
 > * The **Weekly/Daily Update(IVsPtKIxhxH)** Program Stage is mapped to **Daily/Weekly Updates(BTmMxEEl1Xs)** Program Stage
 
+The following diagram shows the various components and steps involved in data sync.
+<img width="1233" alt="Screenshot 2025-01-14 at 11 37 13 AM" src="https://github.com/user-attachments/assets/3445c548-9679-42ae-8e5c-b75b3878038f" />
+
+# Maps
+We use a Zebra custom DHIS2 Maps App to render maps within ZEBRA. 
+The source code for the custom maps app : https://github.com/EyeSeeTea/maps-app , branch : [version-1.23.16-zebra](https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra)
+
+## Compiling the custom app.
+PR: https://github.com/EyeSeeTea/maps-app/pull/2
+
+* Add in package.json in build script the corresponding DHIS2_BASE_URL and save
+* run yarn install
+* run yarn build
+* You will get the zebra-custom-maps-app.zip to install in the instance
+* Remove old version in the instance and install zebra-custom-maps-app.zip (sometimes after this, you have to empty cache and hard reload in browser)
+
+
+## Map in Dashboard page - All public health events
+* Source of map data: the number of active events (TEIs) in the Zebra Alerts program but only the ones that are linked to a National event. Then this number of events would be displayed per province(like in prototype) and if the user drills down in a map then per district. To know TEIs in Zebra Alerts program is linked to a TEI in National Zebra program we need to map
+* Source IBS: check disease
+* Source EBS: check hazard type (event type)
+* When we filter in the Map in Dashboard page by a province or a district, just show that part of the map with the number of active events (TEIs) in the Alerts program  in that province/district, and the rest in white/gray color
+* filter component above the map not needed → delete
+* There will be a filter in the top of the page to filter by repond/alert/watch, another by disease and another by province/district
+* When choosing filter by province/district → source of map will be the number of active TEIs in Zebra Alerts program created in that org unit (province/district)
+* When you click on a province/district in map, you’ll have more info related to the # of events in that specific province/district (map popup): by incident status and inside this by disease the # of TEIs
+*  allows drill down/up in map
+
+### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
+
+* program indicator counting number of active TEIs in Zebra Alerts Program:
+* -IBS (disease, Outbreak ID):
+* 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and each disease per incident status (repond/alert/watch): total = # diseases * 3
+* 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status). total = # diseases
+* 	-EBS (Event type, EMS Id):
+* 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) per incident status (repond/alert/watch): total = # hazard types * 3
+* 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) nd also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status): total = # hazard types
+
+
+## Map in Event tracker page - Districts affected 
+* Source of map data: number of suspected cases in Zebra Alerts program but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source
+* Maybe have a filter with: suspected cases, confirmed cases and probable cases ?
+
+### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
+
+* program indicator sum of number of suspected cases in Zebra Alerts Program events:
+* 1 program indicator sum of number of suspected cases per disease: total = # diseases
+* 1 program indicator sum of number of suspected cases per hazard type(event type): total = # hazard types
+* If we have a filter by cases (suspected, confirmed and probable):
+* 1 program indicator sum of number of suspected cases per disease: total = # diseases
+* 1 program indicator sum of number of suspected cases per hazard type(event type): total = # hazard types
+* 1 program indicator sum of number of confirmed cases per disease: total = # diseases
+* 1 program indicator sum of number of confirmed cases per hazard type(event type): total = # hazard types
+* 1 program indicator sum of number of probable cases per disease: total = # diseases
+* 1 program indicator sum of number of probable cases per hazard type(event type): total = # hazard types
 
 
