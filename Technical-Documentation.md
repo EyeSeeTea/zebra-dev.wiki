@@ -120,16 +120,9 @@ map-config:
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
-* program indicator sum of number of suspected cases in Zebra Alerts Program events:
+* program indicator sum of number of suspected cases in Zebra Alerts Program events and the same for Case program events:
 * 1 program indicator sum of number of suspected cases per disease: total = # diseases
 * 1 program indicator sum of number of suspected cases per hazard type(event type): total = # hazard types
-* If we have a filter by cases (suspected, confirmed and probable):
-* 1 program indicator sum of number of suspected cases per disease: total = # diseases
-* 1 program indicator sum of number of suspected cases per hazard type(event type): total = # hazard types
-* 1 program indicator sum of number of confirmed cases per disease: total = # diseases
-* 1 program indicator sum of number of confirmed cases per hazard type(event type): total = # hazard types
-* 1 program indicator sum of number of probable cases per disease: total = # diseases
-* 1 program indicator sum of number of probable cases per hazard type(event type): total = # hazard types
 
 
 # Cards and Performance Metrics
