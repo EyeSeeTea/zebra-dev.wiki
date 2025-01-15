@@ -99,13 +99,24 @@ map-config:
 * `currentPage`: `DASHBOARD`. Used in maps-app code to show the type of popup in the map
 * `mapId`: the id of the map created inside the instance in the not custom Maps app that has all data without filtering
 * `programId`: the id of the program (Alerts program ID)
-* `programName`: the code of the program (Code of Alerts program
+* `programName`: the code of the program (Code of Alerts program)
 * `startDate`: the default start date to filter
-* `timeField`: The time field to base event aggregation on
+* `timeField`: The time field to base event aggregation on, in this case `ENROLLMENT_DATE`
 
 ## Map in Event tracker page - Districts affected 
 * Source of map data: number of suspected cases in Zebra Alerts program but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source
-* Maybe have a filter with: suspected cases, confirmed cases and probable cases ?
+* Could be filtered by date (based on EVENT_DATE)
+* The popup shows the number of cases  of that disease or hazard type (event type)
+
+map-config:
+* in datastore: zebra -> maps-config -> event_tracker_alerts key in the object or event_tracker_cases key, depending on the Cases Data Source (eIDSR Case Surveillance or User defined)
+* `currentPage`: `EVENT_TRACKER`. Used in maps-app code to show the type of popup in the map
+* `mapId`: the id of the map created inside the instance in the not custom Maps app that has all data without filtering
+* `programId`: the id of the program (Alerts program ID or Case program ID)
+* `programName`: the code of the program (Code of Alerts program or Case program)
+* `startDate`: the default start date to filter
+* `timeField`: The time field to base event aggregation on, in this case EVENT_DATE
+
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
