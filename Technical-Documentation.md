@@ -76,12 +76,11 @@ PR: https://github.com/EyeSeeTea/maps-app/pull/2
 * Source of map data: the number of active events (TEIs) in the Zebra Alerts program but only the ones that are linked to a National event. Then this number of events would be displayed per province(like in prototype) and if the user drills down in a map then per district. To know TEIs in Zebra Alerts program is linked to a TEI in National Zebra program we need to map
 * Source IBS: check disease
 * Source EBS: check hazard type (event type)
-* When we filter in the Map in Dashboard page by a province or a district, just show that part of the map with the number of active events (TEIs) in the Alerts program  in that province/district, and the rest in white/gray color
-* filter component above the map not needed → delete
-* There will be a filter in the top of the page to filter by repond/alert/watch, another by disease and another by province/district
+* When we filter in the Map in Dashboard page by a province, just show that part of the map with the number of active events (TEIs) in the Alerts program  in that province/district, and the rest in white/gray color
+* There will be a filter in the top of the page to filter by repond/alert/watch, another by disease, another by hazard type, another by province and another by date (based on enrollment date)
 * When choosing filter by province/district → source of map will be the number of active TEIs in Zebra Alerts program created in that org unit (province/district)
 * When you click on a province/district in map, you’ll have more info related to the # of events in that specific province/district (map popup): by incident status and inside this by disease the # of TEIs
-*  allows drill down/up in map
+*  you can drill down/up in map to check districts
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
