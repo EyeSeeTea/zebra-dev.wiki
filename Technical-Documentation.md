@@ -104,9 +104,9 @@ map-config:
 * `timeField`: The time field to base event aggregation on, in this case `ENROLLMENT_DATE`
 
 ## Map in Event tracker page - Districts affected 
-* Source of map data: number of suspected cases in Zebra Alerts program but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source
+* Source of map data: number of suspected cases in Zebra Alerts program or Zebra Case program (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source.
 * Could be filtered by date (based on EVENT_DATE)
-* The popup shows the number of cases  of that disease or hazard type (event type)
+* The popup shows the number of cases of that disease or hazard type (event type) in Zebra Alerts program or Zebra Case program (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) 
 *  you can drill down/up in map to check districts
 
 map-config:
