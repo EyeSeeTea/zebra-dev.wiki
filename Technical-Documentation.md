@@ -63,7 +63,7 @@ We use a Zebra custom DHIS2 Maps App to render maps within ZEBRA.
 The source code for the custom maps app : https://github.com/EyeSeeTea/maps-app , branch : [version-1.23.16-zebra](https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra)
 
 ## Compiling the custom app.
-PR: https://github.com/EyeSeeTea/maps-app/pull/2
+In https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra
 
 * Add in package.json in build script the corresponding DHIS2_BASE_URL and save
 * run yarn install
@@ -107,6 +107,7 @@ map-config:
 * Source of map data: number of suspected cases in Zebra Alerts program but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source
 * Could be filtered by date (based on EVENT_DATE)
 * The popup shows the number of cases  of that disease or hazard type (event type)
+*  you can drill down/up in map to check districts
 
 map-config:
 * in datastore: zebra -> maps-config -> event_tracker_alerts key in the object or event_tracker_cases key, depending on the Cases Data Source (eIDSR Case Surveillance or User defined)
