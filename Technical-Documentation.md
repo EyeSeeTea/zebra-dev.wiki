@@ -84,14 +84,22 @@ PR: https://github.com/EyeSeeTea/maps-app/pull/2
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
-* program indicator counting number of active TEIs in Zebra Alerts Program:
-* -IBS (disease, Outbreak ID):
+program indicator counting number of active TEIs in Zebra Alerts Program:
+-IBS (disease, Outbreak ID):
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and each disease per incident status (repond/alert/watch): total = # diseases * 3
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status). total = # diseases
-* 	-EBS (Event type, EMS Id):
+-EBS (Event type, EMS Id):
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) per incident status (repond/alert/watch): total = # hazard types * 3
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) nd also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status): total = # hazard types
 
+map-config:
+* in datastore: zebra -> maps-config -> dashboard key in the object
+* `currentPage`: `DASHBOARD`. Used in maps-app code to show the type of popup in the map
+* `mapId`: the id of the map created inside the instance in the not custom Maps app that has all data without filtering
+* `programId`: the id of the program (Alerts program ID)
+* `programName`: the code of the program (Code of Alerts program
+* `startDate`: the default start date to filter
+* `timeField`: The time field to base event aggregation on
 
 ## Map in Event tracker page - Districts affected 
 * Source of map data: number of suspected cases in Zebra Alerts program but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source
