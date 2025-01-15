@@ -85,9 +85,11 @@ PR: https://github.com/EyeSeeTea/maps-app/pull/2
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
 program indicator counting number of active TEIs in Zebra Alerts Program:
+
 -IBS (disease, Outbreak ID):
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and each disease per incident status (repond/alert/watch): total = # diseases * 3
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status). total = # diseases
+
 -EBS (Event type, EMS Id):
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) per incident status (repond/alert/watch): total = # hazard types * 3
 * 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) nd also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status): total = # hazard types
