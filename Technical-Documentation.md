@@ -2,8 +2,6 @@
 The ZEBRA code follows the clean architecture design principles. 
 <img width="693" alt="Screenshot 2025-01-13 at 7 18 41 PM" src="https://github.com/user-attachments/assets/5259e4bc-5014-42d8-aaac-46e60b60878f" />
 
-<img width="1130" alt="Screenshot 2025-01-14 at 1 53 54 PM" src="https://github.com/user-attachments/assets/e3a181fa-eb87-484e-8a63-3f43f323ba5d" />
-
 <img width="1728" alt="Zebra-CleanArch-Classes" src="https://github.com/user-attachments/assets/2fefb30b-e66b-4540-9267-117cad0016a7" />
 
 
