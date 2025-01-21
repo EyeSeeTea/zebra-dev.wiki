@@ -142,7 +142,7 @@ This key contains the indicator details for the number of alerts cards in the da
 ## app-config
 Contains app user group details for permissions and case file template details
 ## resources
-Contains resource heirarchy details
+Contains resource hierarchy details
 ## maps-config
 Contains the map details for maps in Dashboard and Event tracker pages
 ## charts-config
