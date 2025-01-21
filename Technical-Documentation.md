@@ -162,3 +162,14 @@ Currently the following forms are supported :
 * incident-response-actions
 * incident-response-action
 * incident-management-team-member-assignment
+
+## useForm
+The [https://github.com/EyeSeeTea/zebra-dev/blob/development/src/webapp/pages/form-page/useForm.ts](useForm) custom hook is responsible for loading a generated form given a form type and entity id. It is also responsible for saving the form data to the appropriate DHIS stage.
+It also handles adding and removing new options in risk assessment questionnaire form and incident response actions form.
+Some important code references: 
+* GetConfigurableFormUseCase - fetches and returns the empty/populated form based on form type.
+* SaveEntityUseCase - saves the populated form to appropriate DHIS program stage/TEA
+* mapEntityToFormState - generates the form based on definition
+* mapFormStateToEntityData - generates the entity from the populated form
+* updateAndValidateFormState - updates and validates the form based on form type
+
