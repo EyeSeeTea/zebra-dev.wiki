@@ -130,3 +130,22 @@ map-config:
 The data for cards and performance metrics in the app are implemented as Indicators in DHIS. 
 Each card and Performance metric has a corresponding indicator and this data is fetched based on the filters applied and displayed within the app.
 The details of this indicator mapping can be found in this document : https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing
+
+# App Configurations in Datastore
+There are various App Configurations that are stored in the datastore so that the app can be configured dynamically.
+## Individual Disease/Hazard Type 
+Each disease/hazard type key contains the alerts, cases, national event tracker id and last sync time details.
+## 717-performance-program-indicators
+This key contains the indicator details for 717 cards in both dashboard and event tracker.
+## active-verified-alerts-program-indicators
+This key contains the indicator details for the number of alerts cards in the dashboard filtered by status.
+## app-config
+Contains app user group details for permissions and case file template details
+## resources
+Contains resource heirarchy details
+## maps-config
+Contains the map details for maps in Dashboard and Event tracker pages
+## charts-config
+Contains the chart details for chart in Event tracker page for each Disease/Hazard Type
+## performance-overview-dimensions
+Contains details for indicators for performance overview table details
