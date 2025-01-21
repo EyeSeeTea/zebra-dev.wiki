@@ -147,5 +147,18 @@ Contains resource hierarchy details
 Contains the map details for maps in Dashboard and Event tracker pages
 ## charts-config
 Contains the chart details for chart in Event tracker page for each Disease/Hazard Type
-## performance-overview-dimensions
+###  performance-overview-dimensions
 Contains details for indicators for performance overview table details
+
+# Creating forms in Zebra App
+The Zebra App have a framework to autogenerate program stages/tracked entity type as a form. The form types can be found at [Configurable Form](https://github.com/EyeSeeTea/zebra-dev/blob/development/src/domain/entities/ConfigurableForm.ts)
+Currently the following forms are supported :
+* disease-outbreak-event
+* disease-outbreak-event-case-data
+* risk-assessment-grading
+* risk-assessment-summary
+* risk-assessment-questionnaire
+* incident-action-plan
+* incident-response-actions
+* incident-response-action
+* incident-management-team-member-assignment
