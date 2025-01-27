@@ -806,6 +806,16 @@
 "Z - # of active - Zika fever - Watch - Notification"  
 "Z - # of active - Zika fever - Watch - Response"  
 ### Program Rules 
+"RTSL_ZEB_PR_ADD_ANOTHER_RAD1"  
+"RTSL_ZEB_PR_ADD_ANOTHER_RAD2"  
+"RTSL_ZEB_PR_ADD_ANOTHER_RAD3"  
+"RTSL_ZEB_PR_ADD_ANOTHER_RAD4"  
+"RTSL_ZEB_PR_APPROPRIATE_CASE_MANAGEMENT_HAS_VALUE"  
+"RTSL_ZEB_PR_APPROPRIATE_PUBLIC_HEALTH_HAS_VALUE"  
+"RTSL_ZEB_PR_APPROPRIATE_RISK_COMMUNICATION_HAS_VALUE"  
+"RTSL_ZEB_PR_ESTABLISH_COORD_MECHANISM_HAS_VALUE"  
+"RTSL_ZEB_PR_RAG_GRADE (DISABLED for test purpose)"  
+"RTSL_ZEB_PR_RAS_GRADE"  
 ## Visualisations 
 ## User Groups & Access 
 ## Notifications 
