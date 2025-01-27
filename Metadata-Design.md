@@ -971,3 +971,16 @@
 "RTSL_ZEBRA_ALERTS - Data Capture"  
 "RTSL_ZEBRA_ALERTS - Data Visualizer"  
 ## Notifications 
+Name: "Verification Status Verified"  
+  
+Message template:  
+Subject template: New Outbreak Alert :  A{ydsfY6zyvt7} / A{agsVaIpit4S} in V{org_unit_name}  
+Message template: There has been a new Outbreak detected for A{ydsfY6zyvt7} / A{agsVaIpit4S} in V{org_unit_name}  
+  
+Please see the details of the outbreak below :  
+  
+Emergence Date:  A{PlAQX9j3tBD}  
+Detection Date :  A{ecYRs96jEwd}  
+Notification Date :  A{h9nPYaleCxE}  
+Incident Manager :  A{PfHEY0p99e7}  
+Verification Status :  A{HvgldgBK8Th}  
