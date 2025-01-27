@@ -441,9 +441,17 @@
 "Sum of number of probable cases in the daily/weekly update stage since the first reported case for that disease"  
 "Sum of number of suspected cases - new in the daily/weekly update stage over last week for that disease"  
 "Sum of number of suspected cases in the daily/weekly update stage since the first reported case for that disease"  
-### Program Rules 
+### Program Rules
+"send alert" 
 ## RTSL_ZEBRA Tracker Program 
 ### Program Stages 
+* Risk Assessment Summary	 
+* Risk Assessment Questionnaire - Standard Questions  
+* Risk Assessment Questionnaire - Custom Questions  
+* Risk Assessment Grading  
+* Incident Action Plan  
+* Incident Response Actions  
+* Incident Management Team Builder  
 ### Program Indicators 
 ### Program Rules 
 ## Visualisations 
