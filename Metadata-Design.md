@@ -952,4 +952,22 @@
 "Risk Assessment History - Unknown"  
 "Risk Assessment History - Zika fever"  
 ## User Groups & Access 
+
+"RTSL_ZEBRA - Access"  
+"RTSL_ZEBRA - Access - Resources"  
+"RTSL_ZEBRA - Admin"  
+"RTSL_ZEBRA - Admin - Resources"  
+"RTSL_ZEBRA - Data Capture"  
+"RTSL_ZEBRA - Data Capture - Resources"  
+"RTSL_ZEBRA - Data Capture - Risk Assessment"  
+"RTSL_ZEBRA - Data Visualizer"  
+"RTSL_ZEBRA - Incident Management Team Members"  
+"RTSL_ZEBRA - Incident Manager"  
+"RTSL_ZEBRA - Incident Response Officers"  
+"RTSL_ZEBRA - National Watch Staff"  
+"RTSL_ZEBRA - Risk Assessor"  
+"RTSL_ZEBRA_ALERTS - Access"  
+"RTSL_ZEBRA_ALERTS - Admin"  
+"RTSL_ZEBRA_ALERTS - Data Capture"  
+"RTSL_ZEBRA_ALERTS - Data Visualizer"  
 ## Notifications 
