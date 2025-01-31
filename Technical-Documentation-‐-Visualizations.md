@@ -3,10 +3,10 @@ We display DHIS visualisations within an iframe for charts in the Zebra App.
 
 
 ## Cases, Deaths and Risk Assessment History Chart
-Each suspected disease and hazard type has a data visualizer visualisation created in DHIS.
+* Each suspected disease and hazard type has a data visualizer visualisation created in DHIS.
 eg : dhis-web-data-visualizer/#/LIS98orZpQq is the visualisation for Risk Assessment History for COVID 19. 
-The id of the visualisation is stored in the datastore. 
-The Zebra App reads the id from datastore based on selected disease/hazard type and displays the corresponding visualisation.
+* The id of the visualisation is stored in the datastore. 
+* The Zebra App reads the id from datastore based on selected disease/hazard type and displays the corresponding visualisation.
 
 ## charts-config
 The charts config datastore key contains the ids of the visualisations grouped by suspected disease/hazard type.
