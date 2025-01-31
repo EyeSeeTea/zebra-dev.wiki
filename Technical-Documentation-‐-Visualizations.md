@@ -12,13 +12,7 @@ eg : dhis-web-data-visualizer/#/LIS98orZpQq is the visualisation for Risk Assess
 The charts config datastore key contains the ids of the visualisations grouped by suspected disease/hazard type.
 eg: The following are the chart configuration for AFP
 
-`>   `{`
-`>     "casesDataSource": "RTSL_ZEB_OS_CASE_DATA_SOURCE_eIDSR",`
-`>     "casesId": "eua7tPT77yi",`
-`>     "deathsId": "lxcJCjP0x2U",`
-`>     "key": "AFP",`
-`>     "riskAssessmentHistoryId": "i73jpuhUhH6"`
-`>   },`
+<img width="394" alt="Screenshot 2025-01-31 at 1 37 51 PM" src="https://github.com/user-attachments/assets/142faa99-8a05-42b8-a7b2-96698bb19bb1" />
 
 
 # Maps
