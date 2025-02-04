@@ -94,16 +94,16 @@ There are various App Configurations that are stored in the datastore so that th
 Each disease/hazard type key contains the alerts, cases, national event tracker id and last sync time details.
 
 ## alerts-717-performance-program-indicators
-This key contains the indicator details for 717 cards in eIDSR Alerts dashboard
+This key contains the indicator details for 717 cards in eIDSR Alerts dashboard (RTSL_ZEBRA_ALERTS program)
 
 ## national-717-performance-program-indicators
-This key contains the indicator details for 717 cards in Zebra Events dashboard
+This key contains the indicator details for 717 cards in Zebra Events dashboard(RTSL_ZEBRA program)
 
-## event-tracker-717-performance-program-indicators 
-This key contains the indicator details for 717 cards in Event Tracker page
+## event-tracker-717-performance-program-indicators
+This key contains the indicator details for 717 cards in Event Tracker page (RTSL_ZEBRA program)
 
 ## active-verified-alerts-program-indicators
-This key contains the indicator details for the number of alerts cards and map in the Zebra Events dashboard.
+This key contains the indicator details for the number of alerts cards and map in the Zebra Events dashboard (RTSL_ZEBRA_ALERTS program)
 
 ## app-config
 Contains app user group details for permissions and case file template details
@@ -125,3 +125,15 @@ Contains details for indicators for performance overview table details in Zebra 
 
 ##  alerts-program-event-tracker-overview-ids
 Contains details for indicators for performance overview table details in eIDSR Alerts dashboard (from RTSL_ZEBRA_ALERTS)
+
+## suspected-cases-alerts-program-indicators
+Contains indicators for map in event tracker page (program RTSL_ZEBRA_ALERTS)
+
+## suspected-cases-cases-program-indicators
+Contains indicators for map in event tracker page (program RTSL_ZEBRA_CASE)
+
+## alerts-program-event-tracker-overview-ids
+Contains indicators for overview cards in event tracker page (program RTSL_ZEBRA_ALERTS)
+
+## cases-program-event-tracker-overview-ids
+Contains indicators for overview cards in event tracker page (program RTSL_ZEBRA_CASE)
