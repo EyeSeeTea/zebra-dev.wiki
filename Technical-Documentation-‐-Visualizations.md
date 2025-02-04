@@ -92,17 +92,36 @@ The details of this indicator mapping can be found in this document : https://do
 There are various App Configurations that are stored in the datastore so that the app can be configured dynamically.
 ## Individual Disease/Hazard Type 
 Each disease/hazard type key contains the alerts, cases, national event tracker id and last sync time details.
-## 717-performance-program-indicators
-This key contains the indicator details for 717 cards in both dashboard and event tracker.
+
+## alerts-717-performance-program-indicators
+This key contains the indicator details for 717 cards in eIDSR Alerts dashboard
+
+## national-717-performance-program-indicators
+This key contains the indicator details for 717 cards in Zebra Events dashboard
+
+## event-tracker-717-performance-program-indicators 
+This key contains the indicator details for 717 cards in Event Tracker page
+
 ## active-verified-alerts-program-indicators
-This key contains the indicator details for the number of alerts cards in the dashboard filtered by status.
+This key contains the indicator details for the number of alerts cards and map in the Zebra Events dashboard.
+
 ## app-config
 Contains app user group details for permissions and case file template details
+
 ## resources
 Contains resource hierarchy details
+
 ## maps-config
 Contains the map details for maps in Dashboard and Event tracker pages
+
 ## charts-config
 Contains the chart details for chart in Event tracker page for each Disease/Hazard Type
-###  performance-overview-dimensions
-Contains details for indicators for performance overview table details
+
+##  performance-overview-dimensions
+Contains details for indicators for performance overview table details in Zebra Events dashboard (from RTSL_ZEBRA program).
+
+##  cases-program-event-tracker-overview-ids
+Contains details for indicators for performance overview table details in Zebra Events dashboard (from RTSL_ZEBRA_CASE program)
+
+##  alerts-program-event-tracker-overview-ids
+Contains details for indicators for performance overview table details in eIDSR Alerts dashboard (from RTSL_ZEBRA_ALERTS)
