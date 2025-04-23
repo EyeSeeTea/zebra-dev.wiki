@@ -102,6 +102,9 @@ This key contains the indicator details for 717 cards in Zebra Events dashboard(
 ## event-tracker-717-performance-program-indicators
 This key contains the indicator details for 717 cards in Event Tracker page (RTSL_ZEBRA program)
 
+## total-717-performance-program-indicators
+This key contains the indicator details for the total number of events for the 717 cards in eIDSR Alerts dashboard (RTSL_ZEBRA_ALERTS program) and Zebra Events dashboard(RTSL_ZEBRA program)  
+
 ## active-verified-alerts-program-indicators
 This key contains the indicator details for the number of alerts cards and map in the Zebra Events dashboard (RTSL_ZEBRA_ALERTS program)
 
