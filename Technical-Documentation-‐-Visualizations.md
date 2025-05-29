@@ -96,6 +96,9 @@ Each disease/hazard type key contains the alerts, cases, national event tracker 
 ## alerts-717-performance-program-indicators
 This key contains the indicator details for 717 cards in eIDSR Alerts dashboard (RTSL_ZEBRA_ALERTS program)
 
+## completed-alerts-717-performance-program-indicators
+This key contains the indicator details for completed events for the 717 cards in eIDSR Alerts dashboard (RTSL_ZEBRA_ALERTS program)
+
 ## national-717-performance-program-indicators
 This key contains the indicator details for 717 cards in Zebra Events dashboard(RTSL_ZEBRA program)
 
