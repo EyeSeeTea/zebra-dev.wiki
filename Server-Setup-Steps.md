@@ -79,7 +79,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 ```
 [program:mdsync-server]
 directory=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json
-command=node index.js -c config.json
+command=node index.js -c app-config.json
 autostart=true
 autorestart=true
 stdout_capture_maxbytes=50MB
@@ -110,7 +110,6 @@ stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER I
 > `sudo supervisorctl status`
 
 > `sudo systemctl disable supervisor` → for disable it as service
-
 
 
 # 2. Mapping Scheduler script setup
