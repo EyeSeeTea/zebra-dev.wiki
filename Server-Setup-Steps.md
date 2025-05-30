@@ -68,9 +68,9 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 > We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
 
 > Supervisor App:
-> sudo apt-get install supervisor
-> sudo supervisorctl status
-> sudo nano /etc/supervisor/conf.d/mdsync.conf
+> `sudo apt-get install supervisor`
+> `sudo supervisorctl status`
+> `sudo nano /etc/supervisor/conf.d/mdsync.conf`
 
 ```
 [program:mdsync-server]
@@ -83,6 +83,21 @@ stderr_capture_maxbytes=50MB
 stdout_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stdout.log`
 stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stderr.log`
 ```
+> `sudo supervisorctl reload`
+> `sudo supervisorctl status`
+> `sudo systemctl enable supervisor` → for enable it as service
+
+> Check if works supervisor App:
+> `ps aux | grep index.js`
+> `sudo kill -s 9 PID`
+> `sudo supervisorctl status` → and check uptime
+
+> Stop supervisor App
+> `sudo supervisorctl stop all`
+> `sudo supervisorctl status`
+> `sudo systemctl disable supervisor` → for disable it as service
+
+
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
