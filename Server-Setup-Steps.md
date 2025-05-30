@@ -53,13 +53,15 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 
 5. Setup metadata sync Scheduler
-> Download metadata-synchronization-server.zip from https://cloud.eyeseetea.com/index.php/s/2sT2HNGjRy64E3W
+> Download metadata-synchronization-server.zip: 
+[metadata-synchronization-server.zip](https://github.com/user-attachments/files/20517848/metadata-synchronization-server.zip)
+
 
 > Unzip metadata-synchronization-server.zip
 
 > cd metadata-synchronization-server
 
-> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/JJjZH7EnBRnPFBT to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url and credentials.
+> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/JJjZH7EnBRnPFBT to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
 
 > node index.js -c app-config.json
 
