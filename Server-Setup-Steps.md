@@ -72,6 +72,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 > sudo supervisorctl status
 > sudo nano /etc/supervisor/conf.d/mdsync.conf
 
+```
 [program:mdsync-server]
 directory=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json
 command=node index.js -c config.json
@@ -81,7 +82,7 @@ stdout_capture_maxbytes=50MB
 stderr_capture_maxbytes=50MB
 stdout_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stdout.log`
 stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stderr.log`
-
+```
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
