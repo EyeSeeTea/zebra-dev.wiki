@@ -41,7 +41,15 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 > In the EIDSR Instance, go to Metadata Sync app
 > Go to Events Sync --> Sync Rules 
 > Add new sync rule
-> Fill in the steps of sync rule to sync EBS and IBS tracker programs. Refer to following sync rule in dev : https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/sync-rules/events/edit/x3N2xyDt804
+> Fill in the steps of sync rule to sync EBS and IBS tracker programs.
+
+> Check in datastore that contains something like this:
+> (metadata-synchronization > rules): 
+[rules.json](https://github.com/user-attachments/files/20517827/rules.json)
+
+> (metadata-synchronization > rules-<MAPPING_ID>)
+[rules-gcVSgSI7FbM.json](https://github.com/user-attachments/files/20517828/rules-gcVSgSI7FbM.json)
+
 
 
 5. Setup metadata sync Scheduler
