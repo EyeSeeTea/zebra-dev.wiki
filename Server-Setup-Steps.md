@@ -115,13 +115,17 @@ stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER I
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
 
-> git clone git@github.com:EyeSeeTea/zebra-dev.git
+> `git clone git@github.com:EyeSeeTea/zebra-dev.git`
 
-> cd zebra-dev
+> `cd zebra-dev`
 
-> yarn install
+> `nvm use`
 
-> copy .env file with zebra credentials to zebra-dev folder
+> `yarn install`
+
+> copy .env file with zebra credentials to zebra-dev folder (change VITE_DHIS2_BASE_URL and VITE_DHIS2_AUTH with correct credentials)
+
+[env-data.json](https://github.com/user-attachments/files/20517997/env-data.json)
 
 > yarn script-map-outbreak-to-alerts 
 
