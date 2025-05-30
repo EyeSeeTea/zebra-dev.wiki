@@ -47,7 +47,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 > (metadata-synchronization > rules): 
 [rules.json](https://github.com/user-attachments/files/20517827/rules.json)
 
-> (metadata-synchronization > rules-<MAPPING_ID>)
+> (metadata-synchronization > rules-<RULES_ID>)
 [rules-gcVSgSI7FbM.json](https://github.com/user-attachments/files/20517828/rules-gcVSgSI7FbM.json)
 
 
