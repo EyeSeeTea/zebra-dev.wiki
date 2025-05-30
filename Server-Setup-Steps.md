@@ -62,7 +62,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > cd metadata-synchronization-server
 
-> Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/JJjZH7EnBRnPFBT to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
+> Copy app-config.json from [ADD SECURE LINK TO SHARE]to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
 
 > It can be executed with: `node index.js -c app-config.json`
 
