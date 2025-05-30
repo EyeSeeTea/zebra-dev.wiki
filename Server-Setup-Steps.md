@@ -34,7 +34,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization > mappings-<MAPPING_ID>) and replace the json.
 
-[mappings_ZEBRA-eIDSR.json](https://github.com/user-attachments/files/20517722/mappings_ZEBRA-eIDSR.json)
+[mappings_ZEBRA-eIDSR.json](https://github.com/user-attachments/files/20518817/mappings_ZEBRA-eIDSR.json)
 
 
 4. Create a Sync rule
@@ -45,11 +45,12 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > Check in datastore that contains something like this:
 > (metadata-synchronization > rules): 
-[rules.json](https://github.com/user-attachments/files/20517827/rules.json)
+
+[rules.json](https://github.com/user-attachments/files/20518823/rules.json)
 
 > (metadata-synchronization > rules-<RULES_ID>)
-[rules-gcVSgSI7FbM.json](https://github.com/user-attachments/files/20517828/rules-gcVSgSI7FbM.json)
 
+[rules-gcVSgSI7FbM.json](https://github.com/user-attachments/files/20518821/rules-gcVSgSI7FbM.json)
 
 
 5. Setup metadata sync Scheduler
