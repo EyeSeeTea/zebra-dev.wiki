@@ -32,9 +32,9 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > You can manually map each program, program stage, TEA, Data Element, Option from EIDSR to Zebra OR
 
-> The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization/mappings-<Id>) and replace the json.
+> The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization > mappings-<MAPPING_ID>) and replace the json.
 
-> [metadata-mappings.json](https://github.com/user-attachments/files/17929561/metadata-mappings.json)
+[mappings_ZEBRA-eIDSR.json](https://github.com/user-attachments/files/20517722/mappings_ZEBRA-eIDSR.json)
 
 
 4. Create a Sync rule
