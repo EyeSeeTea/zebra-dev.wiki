@@ -63,9 +63,24 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > Copy app-config.json from https://cloud.eyeseetea.com/index.php/s/JJjZH7EnBRnPFBT to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
 
-> node index.js -c app-config.json
+> It can be executed with: `node index.js -c app-config.json`
 
 > We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
+
+> Supervisor App:
+> sudo apt-get install supervisor
+> sudo supervisorctl status
+> sudo nano /etc/supervisor/conf.d/mdsync.conf
+
+[program:mdsync-server]
+directory=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json
+command=node index.js -c config.json
+autostart=true
+autorestart=true
+stdout_capture_maxbytes=50MB
+stderr_capture_maxbytes=50MB
+stdout_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stdout.log`
+stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER IS WITH index.js and the app-config.json and add this at the end `/dev-stderr.log`
 
 
 # 2. Mapping Scheduler script setup
