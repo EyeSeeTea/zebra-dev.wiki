@@ -154,7 +154,9 @@ Troubleshooting:
 > To install nvm:
 
 > `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+
 > `source ~/.bashrc`
+
 > `nvm --version`
 
 > To install node version: `nvm install 16.14.0`
@@ -189,7 +191,9 @@ Troubleshooting:
 > To install nvm:
 
 > `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+
 > `source ~/.bashrc`
+
 > `nvm --version`
 
 > To install node version: `nvm install 16.14.0`
