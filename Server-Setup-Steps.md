@@ -149,6 +149,16 @@ Some commands of Supervisor App:
 
 > `sudo journalctl -u supervisor`
 
+Troubleshooting:
+> If the scheduler does not work check the node version (checked with v16.14.0 it works). If it is less tri to change the version with nvm.
+> To install nvm:
+
+> `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+> `source ~/.bashrc`
+> `nvm --version`
+
+> To install node version: `nvm install 16.14.0`
+
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
@@ -172,7 +182,31 @@ This is only one example of the .env content:
 
 15 */2 * * * echo "[$(date)] Running mapping script" >> ROUTE TO zebra-dev FOLDER and add at the end `/cron.log` && cd ROUTE TO zebra-dev FOLDER && yarn script-map-outbreak-to-alerts >> ROUTE TO zebra-dev FOLDER and add at the end `cron.log` 2>&1
 
-You also can check the logs in ZEBRA_MAPPING_LOGGER at National Org Unit level.
+> You also can check the logs in ZEBRA_MAPPING_LOGGER at National Org Unit level.
+
+Troubleshooting:
+> If the scheduler does not work check the node version (checked with v16.14.0 it works). If it is less tri to change the version with nvm.
+> To install nvm:
+
+> `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+> `source ~/.bashrc`
+> `nvm --version`
+
+> To install node version: `nvm install 16.14.0`
+>  If `nvm --version` does not work:
+
+> This tells your shell where nvm is installed: `export NVM_DIR="$HOME/.nvm"` 
+> Load the nvm script if it exists: `[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"`
+> Script:
+```
+#!/bin/bash
+export NVM_DIR="/root/.nvm"
+source "$NVM_DIR/nvm.sh"
+nvm use 18.19.0 > /dev/null
+echo "[$(date)] Running mapping script" >> /home/znphi/zebra-dev/outbreak.log
+cd /home/znphi/zebra-dev/
+/root/.nvm/versions/node/v18.19.0/bin/yarn script-map-outbreak-to-alerts >> /home/znphi/zebra-dev/outbreak.log 2>&1
+```
 
 
 # 3. Maps
