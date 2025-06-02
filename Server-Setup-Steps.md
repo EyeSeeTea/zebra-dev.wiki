@@ -111,6 +111,44 @@ stderr_logfile=ADD HERE THE ROUTE WHERE metadata-synchronization-server FOLDER I
 
 > `sudo systemctl disable supervisor` → for disable it as service
 
+Some commands of Supervisor App:
+
+> Enable Supervisor to start automatically on system boot
+
+> `sudo systemctl enable supervisor`
+
+> Start the Supervisor service immediately (without rebooting)
+
+> `sudo systemctl start supervisor`
+
+> Check the current status of the Supervisor service
+
+> `sudo systemctl status supervisor`
+
+> Check the status of all processes managed by Supervisor
+
+> `sudo supervisorctl status`
+
+> Reload Supervisor configuration (reloads .conf files)
+
+> `sudo supervisorctl reload`
+
+> Restart the Supervisor daemon and all managed processes
+
+> `sudo systemctl restart supervisor`
+
+> Stop the Supervisor service
+
+> `sudo systemctl stop supervisor`
+
+> Disable Supervisor from starting at boot
+
+> `sudo systemctl disable supervisor`
+
+> View logs for Supervisor service (via journalctl)
+
+> `sudo journalctl -u supervisor`
+
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
