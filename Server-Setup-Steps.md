@@ -169,8 +169,9 @@ This is only one example of the .env content:
 
 > Once the script works, this needs to be run every X hours on the server by setting up a cron job. This example is every 3 hours:
 
-0 */3 * * * echo "[$(date)] Running mapping script" >> ROUTE TO zebra-dev FOLDER and add at the end `/cron.log` && cd ROUTE TO zebra-dev FOLDER && yarn script-map-outbreak-to-alerts >> ROUTE TO zebra-dev FOLDER and add at the end `cron.log` 2>&1
+15 */2 * * * echo "[$(date)] Running mapping script" >> ROUTE TO zebra-dev FOLDER and add at the end `/cron.log` && cd ROUTE TO zebra-dev FOLDER && yarn script-map-outbreak-to-alerts >> ROUTE TO zebra-dev FOLDER and add at the end `cron.log` 2>&1
 
+You also can check the logs in ZEBRA_MAPPING_LOGGER at National Org Unit level.
 
 
 # 3. Maps
