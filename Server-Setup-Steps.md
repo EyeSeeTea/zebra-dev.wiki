@@ -163,7 +163,8 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > copy .env file with zebra credentials to zebra-dev folder (change VITE_DHIS2_BASE_URL and VITE_DHIS2_AUTH with correct credentials)
 This is only one example of the .env content:
-[env-data.json](https://github.com/user-attachments/files/20517997/env-data.json)
+
+[env-data.json](https://github.com/user-attachments/files/20552019/env-data.json)
 
 > To run the script once: `yarn script-map-outbreak-to-alerts` 
 
