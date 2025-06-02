@@ -167,7 +167,7 @@ This is only one example of the .env content:
 
 > To run the script once: `yarn script-map-outbreak-to-alerts` 
 
-> Once the script works, this needs to be run every X hours on the server by setting up a cron job. This example is every 3 hours:
+> Once the script works, this needs to be run every X hours on the server by setting up a cron job. This example is every 2 hours but starting 15 minutes past the hour:
 
 15 */2 * * * echo "[$(date)] Running mapping script" >> ROUTE TO zebra-dev FOLDER and add at the end `/cron.log` && cd ROUTE TO zebra-dev FOLDER && yarn script-map-outbreak-to-alerts >> ROUTE TO zebra-dev FOLDER and add at the end `cron.log` 2>&1
 
