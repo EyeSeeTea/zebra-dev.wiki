@@ -170,6 +170,8 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > `cd zebra-dev`
 
+> `git pull origin development`
+
 > `nvm use`
 
 > `yarn install`
