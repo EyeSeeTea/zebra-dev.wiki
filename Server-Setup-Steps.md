@@ -187,6 +187,10 @@ This is only one example of the .env content:
 
 15 */2 * * * echo "[$(date)] Running mapping script" >> ROUTE TO zebra-dev FOLDER and add at the end `/cron.log` && cd ROUTE TO zebra-dev FOLDER && yarn script-map-outbreak-to-alerts >> ROUTE TO zebra-dev FOLDER and add at the end `cron.log` 2>&1
 
+Example:
+> `15 */2 * * * echo "[$(date)] Running outbreak script" >> /home/user/zebra-dev/cron.log && cd /home/user/zebra-dev && yarn script-map-outbreak-to-alerts >> /home/user/zebra-dev/cron.log 2>&1`
+
+
 > You also can check the logs in ZEBRA_MAPPING_LOGGER at National Org Unit level.
 
 Troubleshooting:
