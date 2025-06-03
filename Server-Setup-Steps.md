@@ -161,6 +161,7 @@ Troubleshooting:
 
 > To install node version: `nvm install 16.14.0`
 
+> To avoid certificate issues we need use `NODE_TLS_REJECT_UNAUTHORIZED=0` in the metadata scheduler script.
 
 # 2. Mapping Scheduler script setup
 Zebra uses an independent script to map Zebra Events Trackers to Alerts. This script is also responsible to send notifications to Zebra users on creation of Zebra alerts. Run the following steps to setup the script on Zebra UAT/Prod instance.
