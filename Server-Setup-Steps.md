@@ -269,24 +269,22 @@ For checking the mapId go to core Maps app --> File --> Open --> Choose Dashboar
 }
 ```
 
-* key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup.
+* key `active-verified-alerts-program-indicators`: indicators used in Dashboard map (RTSL_ZEBRA_ALERTS program). `disease`, `incidentStatus` should be the values selected in the filters of the page or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup.
 
 Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
+[example-active-verified-alerts-program-indicators.json](https://github.com/user-attachments/files/20584820/example-active-verified-alerts-program-indicators.json)
 
-[example-active-verified-alerts-program-indicators.json](https://github.com/user-attachments/files/17946347/example-active-verified-alerts-program-indicators.json)
 
 ```
 [
   {
     "disease": "ALL",
-    "hazardType": "ALL",
     "id": "",
     "incidentStatus": "ALL",
     "name": "Number of active verified"
   },
   {
     "disease": "ALL",
-    "hazardType": "ALL",
     "id": "",
     "incidentStatus": "Watch",
     "name": "Number of active verified - Watch"
@@ -295,25 +293,21 @@ Here you can find an example without the `id` that you can check in datastore of
 ]
 ```
 
-* key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `hazardType`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+* key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
 
 Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
-
-[example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/17946349/example-cases-alerts-program-indicators.json)
-
+[example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/20584815/example-cases-alerts-program-indicators.json)
 
 ```
 [
   {
     "disease": "ALL",
-    "hazardType": "ALL",
     "id": "",
     "incidentStatus": "ALL",
     "name": "Number of Cases"
   },
   {
     "disease": "RTSL_ZEB_OS_DISEASE_ACUTE_RESPIRATORY",
-    "hazardType": null,
     "id": "",
     "incidentStatus": null,
     "name": "Number of Cases - Acute respiratory"
