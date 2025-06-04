@@ -3,16 +3,16 @@ We display DHIS visualisations within an iframe for charts in the Zebra App.
 
 
 ## Cases, Deaths and Risk Assessment History Chart
-* Each suspected disease and hazard type has a data visualizer visualisation created in DHIS.
+* Each suspected disease has a data visualizer visualisation created in DHIS.
 eg : dhis-web-data-visualizer/#/LIS98orZpQq is the visualisation for Risk Assessment History for COVID 19. 
 * The id of the visualisation is stored in the datastore. 
-* The Zebra App reads the id from datastore based on selected disease/hazard type and displays the corresponding visualisation.
+* The Zebra App reads the id from datastore based on selected disease type and displays the corresponding visualisation.
 
 ## charts-config
-The charts config datastore key contains the ids of the visualisations grouped by suspected disease/hazard type.
+The charts config datastore key contains the ids of the visualisations grouped by suspected disease. Combined charts for "Cases & Deaths" can have a visualisation id for each datastore (ND1/ND2) if case data source is eIDSR, or total counts if User Defined
 eg: The following are the chart configuration for AFP
 
-<img width="394" alt="Screenshot 2025-01-31 at 1 37 51 PM" src="https://github.com/user-attachments/assets/142faa99-8a05-42b8-a7b2-96698bb19bb1" />
+<img width="394" alt="Screenshot 2025-01-31 at 1 37 51 PM" src="https://github.com/user-attachments/assets/38f7b303-520d-4bcb-bfbc-b03aa4c075cc"/>
 
 
 # Maps
@@ -32,9 +32,8 @@ In https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra
 ## Map in Dashboard page - All public health events
 * Source of map data: the number of active events (TEIs) in the Zebra Alerts program but only the ones that are linked to a National event. Then this number of events would be displayed per province(like in prototype) and if the user drills down in a map then per district. To know TEIs in Zebra Alerts program is linked to a TEI in National Zebra program we need to map
 * Source IBS: check disease
-* Source EBS: check hazard type (event type)
 * When we filter in the Map in Dashboard page by a province, just show that part of the map with the number of active events (TEIs) in the Alerts program  in that province/district, and the rest in white/gray color
-* There will be a filter in the top of the page to filter by repond/alert/watch, another by disease, another by hazard type, another by province and another by date (based on enrollment date)
+* There will be a filter in the top of the page to filter by repond/alert/watch, another by disease, another by province and another by date (based on enrollment date)
 * When choosing filter by province/district → source of map will be the number of active TEIs in Zebra Alerts program created in that org unit (province/district)
 * When you click on a province/district in map, you’ll have more info related to the # of events in that specific province/district (map popup): by incident status and inside this by disease the # of TEIs
 *  you can drill down/up in map to check districts
@@ -61,9 +60,10 @@ map-config:
 * `timeField`: The time field to base event aggregation on, in this case `ENROLLMENT_DATE`
 
 ## Map in Event tracker page - Districts affected 
-* Source of map data: number of suspected cases in Zebra Alerts program or Zebra Case program (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page if IBS source, or the same hazard type (event type) that the TEI in Zebra National program shown in the current page if EBS source.
+* Source of map data: number of suspected cases in Zebra Case program either broken down by data source (ND1/ND2) or total number (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page.
 * Could be filtered by date (based on EVENT_DATE)
-* The popup shows the number of cases of that disease or hazard type (event type) in Zebra Alerts program or Zebra Case program (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) 
+* Could be filtered by data source (if eIDSR)
+* The popup shows the number of cases of that disease program by data source or total (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) 
 *  you can drill down/up in map to check districts
 
 map-config:
@@ -80,7 +80,6 @@ map-config:
 
 * program indicator sum of number of suspected cases in Zebra Alerts Program events and the same for Case program events:
 * 1 program indicator sum of number of suspected cases per disease: total = # diseases
-* 1 program indicator sum of number of suspected cases per hazard type(event type): total = # hazard types
 
 
 # Cards and Performance Metrics
@@ -90,8 +89,8 @@ The details of this indicator mapping can be found in this document : https://do
 
 # App Configurations in Datastore
 There are various App Configurations that are stored in the datastore so that the app can be configured dynamically.
-## Individual Disease/Hazard Type 
-Each disease/hazard type key contains the alerts, cases, national event tracker id and last sync time details.
+## Individual Disease 
+Each disease key contains the alerts, cases, national event tracker id and last sync time details.
 
 ## alerts-717-performance-program-indicators
 This key contains the indicator details for 717 cards in eIDSR Alerts dashboard (RTSL_ZEBRA_ALERTS program)
@@ -112,7 +111,7 @@ This key contains the indicator details for the total number of events for the 7
 This key contains the indicator details for the number of alerts cards and map in the Zebra Events dashboard (RTSL_ZEBRA_ALERTS program)
 
 ## app-config
-Contains app user group details for permissions and case file template details
+Contains app user group details for permissions, case file template details, default data source (ND1 by default) when creating a national event
 
 ## resources
 Contains resource hierarchy details
@@ -121,8 +120,7 @@ Contains resource hierarchy details
 Contains the map details for maps in Dashboard and Event tracker pages
 
 ## charts-config
-Contains the chart details for chart in Event tracker page for each Disease/Hazard Type
-
+Contains the chart details for chart in Event tracker page for each Disease
 ##  performance-overview-dimensions
 Contains details for indicators for performance overview table details in Zebra Events dashboard (from RTSL_ZEBRA program).
 
