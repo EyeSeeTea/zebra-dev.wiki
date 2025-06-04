@@ -2,6 +2,8 @@
 ### Program Stages 
 * Daily/Weekly Updates
 ### Program Indicators 
+[RTSL_ZEBRA_ALERTS-indicators.csv](https://github.com/user-attachments/files/20584531/alert-indicators.csv)
+
 "# of Alerts"  
 "# of Cases"  
 "# of Cases - AFP"  
@@ -453,6 +455,8 @@
 * Incident Response Actions  
 * Incident Management Team Builder  
 ### Program Indicators 
+[RTSL_ZEBRA-indicators.csv](https://github.com/user-attachments/files/20584574/zebra-indicators.csv)
+
 "All enrollments"  
 "All targets National "  
 "Attack Rate - HIGH"  
@@ -816,7 +820,16 @@
 "RTSL_ZEB_PR_ESTABLISH_COORD_MECHANISM_HAS_VALUE"  
 "RTSL_ZEB_PR_RAG_GRADE (DISABLED for test purpose)"  
 "RTSL_ZEB_PR_RAS_GRADE"  
+
+
+## RTSL_ZEBRA_CASE Tracker Program 
+### Program Indicators
+[RTSL_ZEBRA_CASE-indicators.csv](https://github.com/user-attachments/files/20584596/case-indicators.csv)
+
+
 ## Visualisations 
+[visualizations.csv](https://github.com/user-attachments/files/20584656/visualizations.csv)
+
 "# Cases - AFP - ZEBRA_CASE"  
 "# Cases - Acute VHF - ZEBRA_CASE"  
 "# Cases - Acute respiratory - ZEBRA_CASE"  
