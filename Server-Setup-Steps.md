@@ -191,7 +191,7 @@ Example:
 > `15 */2 * * * echo "[$(date)] Running outbreak script" >> /home/user/zebra-dev/cron.log && cd /home/user/zebra-dev && yarn script-map-outbreak-to-alerts >> /home/user/zebra-dev/cron.log 2>&1`
 
 
-> You also can check the logs in ZEBRA_MAPPING_LOGGER at National Org Unit level.
+> You also can check the logs in ZEBRA_MAPPING_LOGGER program at National Org Unit level, or in the cron.log file.
 
 Troubleshooting:
 > If the scheduler does not work check the node version (checked with v16.14.0 it works). If it is less tri to change the version with nvm.
