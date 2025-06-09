@@ -10,5 +10,6 @@ EIDSR has the data for EBS and IBS programs at Health Facility, District and Pro
 
 The following diagram shows the various components and steps involved in data sync.
 
-![image](https://github.com/user-attachments/assets/2655007e-3dc5-4304-8263-656b29491ac7)
+![image](https://github.com/user-attachments/assets/a11666fb-6621-4a96-beed-f1bdfa8f3d44)
+
 
