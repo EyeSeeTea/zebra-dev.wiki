@@ -9,4 +9,6 @@ EIDSR has the data for EBS and IBS programs at Health Facility, District and Pro
 > * The **Weekly/Daily Update(IVsPtKIxhxH)** Program Stage is not mapped because we only need the attributes of the TEIs
 
 The following diagram shows the various components and steps involved in data sync.
-<img width="1233" alt="Screenshot 2025-01-14 at 11 37 13 AM" src="https://github.com/user-attachments/assets/3445c548-9679-42ae-8e5c-b75b3878038f" />
+
+![image](https://github.com/user-attachments/assets/2655007e-3dc5-4304-8263-656b29491ac7)
+
