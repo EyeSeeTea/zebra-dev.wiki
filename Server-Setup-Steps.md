@@ -41,7 +41,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 > In the EIDSR Instance, go to Metadata Sync app
 > Go to Events Sync --> Sync Rules 
 > Add new sync rule
-> Fill in the steps of sync rule to sync EBS and IBS tracker programs.
+> Fill in the steps of sync rule to sync EBS and IBS tracker programs. In organisation units choose all the districts (or choose all the organizations units where the alerts you want to sync are). In programs filter by Tracker Program with Program Stages and choose only 00 Alert Notification - Tracker and 16Event Management Surveillance (EMS-EBS) (or choose all programs where the alerts you want to sync are). In Period choose Since last successful execution. Choose all TEIs, disable Sync all events and do not choose any as we only need to sync the attributes of each TEI. And in Scheduling enable it and set Frequency `0 0 */2 * * ?` (At 0 minutes past the hour, every 2 hours)
 
 > Check in datastore that contains something like this:
 > (metadata-synchronization > rules): 
@@ -62,7 +62,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > cd metadata-synchronization-server
 
-> Copy app-config.json from [ADD SECURE LINK TO SHARE]to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
+> Copy app-config.json from [ADD SECURE LINK TO SHARE] to metadata-synchronization-server folder. Make appropriate changes to app-config.json for UAT/Prod Url (baseUrl) and credentials (username and password).
 
 > It can be executed with: `node index.js -c app-config.json`
 
