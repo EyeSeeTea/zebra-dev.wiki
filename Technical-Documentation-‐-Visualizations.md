@@ -122,9 +122,6 @@ This key contains the indicator details for the number of alerts cards and map i
 ## app-config
 Contains app user group details for permissions, case file template details, default data source (ND1 by default) when creating a national event
 
-## resources
-Contains resource hierarchy details
-
 ## maps-config
 Contains the map details for maps in Dashboard and Event tracker pages
 
