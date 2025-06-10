@@ -12,7 +12,10 @@ eg : dhis-web-data-visualizer/#/LIS98orZpQq is the visualisation for Risk Assess
 The charts config datastore key contains the ids of the visualisations grouped by disease. Combined charts for "Cases & Deaths" can have a visualisation id for each datastore (ND1/ND2) if case data source is eIDSR, or total counts if User Defined
 eg: The following are the chart configuration for AFP
 
+
 <img width="394" alt="Screenshot 2025-01-31 at 1 37 51 PM" src="https://github.com/user-attachments/assets/38f7b303-520d-4bcb-bfbc-b03aa4c075cc"/>
+
+[example-charts-config.json](https://github.com/user-attachments/files/20668623/example-charts-config.json)
 
 
 # Maps
