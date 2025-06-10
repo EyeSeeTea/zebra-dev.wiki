@@ -251,17 +251,19 @@ For checking the mapId go to core Maps app --> File --> Open --> Choose Dashboar
 {
   "dashboard": {
     "currentPage": "DASHBOARD",
-    "mapId": "",
-    "programId": "",
+    "mapId": "o21gyy5skXI",
+    "programId": "MQtbs8UkBxy",
+    "programIndicatorDatastoreKey": "active-verified-alerts-program-indicators",
     "programName": "RTSL_ZEBRA_ALERTS",
     "startDate": "2000-01-01",
     "timeField": "ENROLLMENT_DATE"
   },
   "event_tracker": {
     "currentPage": "EVENT_TRACKER",
-    "mapId": "",
-    "programId": "",
-    "programName": "RTSL_ZEBRA_ALERTS",
+    "mapId": "ekmIpnv7d1t",
+    "programId": "A0fHWmkFPzX",
+    "programIndicatorDatastoreKey": "suspected-cases-cases-program-indicators",
+    "programName": "RTSL_ZEBRA_CASE",
     "startDate": "2000-01-01",
     "timeField": "EVENT_DATE"
   }
