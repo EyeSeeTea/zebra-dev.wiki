@@ -87,7 +87,7 @@ map-config:
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
-* program indicator sum of number of suspected cases in Zebra Alerts Program events and the same for Case program events:
+* program indicator sum of number of suspected cases in Zebra Cases Program events:
 * 1 program indicator sum of number of suspected cases per disease: total = # diseases
 
 
