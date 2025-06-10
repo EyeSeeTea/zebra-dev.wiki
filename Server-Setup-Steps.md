@@ -297,7 +297,8 @@ Here you can find an example without the `id` that you can check in datastore of
 * key `suspected-cases-cases-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_CASE program). `disease`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup. `dataSource` is ND1 or ND2, or null if not apply
 
 Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
-[example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/20584815/example-cases-alerts-program-indicators.json)
+[example-suspected-cases-cases-program-indicators.json](https://github.com/user-attachments/files/20668257/example-suspected-cases-cases-program-indicators.json)
+
 
 ```
 [
