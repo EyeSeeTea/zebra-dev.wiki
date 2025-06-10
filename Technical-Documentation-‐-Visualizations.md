@@ -22,15 +22,19 @@ eg: The following are the chart configuration for AFP
 We use a Zebra custom DHIS2 Maps App to render maps within ZEBRA. 
 The source code for the custom maps app : https://github.com/EyeSeeTea/maps-app , branch : [version-1.23.16-zebra](https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra)
 
-## Compiling the custom app.
-In https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra
+The Custom Maps App (core app) of Zebra instance has version 1.23.16, hence in the repo there is a branch version-1.23.16 to work with this version. From this version branch there is a branch called [version-1.23.16-zebra](https://github.com/EyeSeeTea/maps-app/tree/version-1.23.16-zebra) that is the one used in ZEBRA project to build Zebra custom DHIS2 Maps App, so this branch never has to be removed or merged
 
-* Add in package.json in build script the corresponding DHIS2_BASE_URL and save
-* run yarn install
-* run yarn build
-* You will get the zebra-custom-maps-app.zip to install in the instance
-* Remove old version in the instance and install zebra-custom-maps-app.zip (sometimes after this, you have to empty cache and hard reload in browser)
+Compiling and install the maps app:
 
+1. Make sure to merge all PRs to have all the features you need for maps-app into `version-1.23.16-zebra` branch. Go to this branch.
+2. Add in package.json in build script the corresponding `DHIS2_BASE_URL` and save
+3. run `yarn install`
+4. run `yarn build`
+5. You will get the `zebra-custom-maps-app.zip` 
+6. **Remove old verion in the instance and install `zebra-custom-maps-app.zip` (sometimes after this, you have to empty cache and hard reload in browser)**
+
+Troubleshooting:
+Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one. Also check all datastore configurations are ok.
 
 ## Map in Dashboard page - All public health events
 * Source of map data: the number of active events (TEIs) in the Zebra Alerts program but only the ones that are linked to a National event. Then this number of events would be displayed per province(like in prototype) and if the user drills down in a map then per district. To know TEIs in Zebra Alerts program is linked to a TEI in National Zebra program we need to map
