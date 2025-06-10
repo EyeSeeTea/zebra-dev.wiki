@@ -47,15 +47,15 @@ Test in ZEBRA App if everything is well installed. If not check if you have all 
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
 
-program indicator counting number of active TEIs in Zebra Alerts Program:
+program indicator counting number of active verified alerts (TEIs) in Zebra Alerts Program:
 
 -IBS (disease, Outbreak ID):
-* 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and each disease per incident status (repond/alert/watch): total = # diseases * 3
-* 1 program indicator counting number of active TEIs in Zebra Alerts Program per disease and also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status). total = # diseases
+* 1 program indicator counting number of active verified alerts (TEIs) in Zebra Alerts Program per disease and each disease per incident status (repond/alert/watch): total = # diseases * 3
+* 1 program indicator counting number of active verified alerts (TEIs) in Zebra Alerts Program per disease and also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status). total = # diseases
 
 -EBS (Event type, EMS Id):
-* 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) per incident status (repond/alert/watch): total = # hazard types * 3
-* 1 program indicator counting number of active TEIs in Zebra Alerts Program per hazard type and each hazard type(event type) nd also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status): total = # hazard types
+* 1 program indicator counting number of active verified alerts (TEIs) in Zebra Alerts Program per hazard type and each hazard type(event type) per incident status (repond/alert/watch): total = # hazard types * 3
+* 1 program indicator counting number of active verified alerts (TEIs) in Zebra Alerts Program per hazard type and each hazard type(event type) nd also matching these 3 incident status: repond/alert/watch (to be able to show map without filtering by any incident status): total = # hazard types
 
 map-config:
 * in datastore: zebra -> maps-config -> dashboard key in the object
@@ -65,22 +65,24 @@ map-config:
 * `programName`: the code of the program (Code of Alerts program)
 * `startDate`: the default start date to filter
 * `timeField`: The time field to base event aggregation on, in this case `ENROLLMENT_DATE`
+* `programIndicatorDatastoreKey`: the key in datastore to get program indicators needed (In Alerts Dashboard: `active-verified-alerts-program-indicators`)
 
 ## Map in Event tracker page - Districts affected 
-* Source of map data: number of suspected cases in Zebra Case program either broken down by data source (ND1/ND2) or total number (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the TEIs used to calculate the total number of suspected cases should have the same disease that the TEI in Zebra National program shown in the current page.
+* Source of map data: number of suspected cases in Zebra Case program either broken down by data source (ND1/ND2) or total number (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the alerts (TEIs) used to calculate the total number of suspected cases should have the same confirmed disease that the disease outbreak event (TEI) in Zebra National program shown in the current page.
 * Could be filtered by date (based on EVENT_DATE)
 * Could be filtered by data source (if eIDSR)
 * The popup shows the number of cases of that disease program by data source or total (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) 
 *  you can drill down/up in map to check districts
 
 map-config:
-* in datastore: zebra -> maps-config -> event_tracker_alerts key in the object or event_tracker_cases key, depending on the Cases Data Source (eIDSR Case Surveillance or User defined)
+* in datastore: zebra -> maps-config -> event_tracker_cases key
 * `currentPage`: `EVENT_TRACKER`. Used in maps-app code to show the type of popup in the map
 * `mapId`: the id of the map created inside the instance in the not custom Maps app that has all data without filtering
 * `programId`: the id of the program (Alerts program ID or Case program ID)
 * `programName`: the code of the program (Code of Alerts program or Case program)
 * `startDate`: the default start date to filter
 * `timeField`: The time field to base event aggregation on, in this case EVENT_DATE
+* `programIndicatorDatastoreKey`: the key in datastore to get program indicators needed (In Event tracker page: `suspected-cases-cases-program-indicators`)
 
 
 ### [Metadata](https://docs.google.com/spreadsheets/d/11dSefsH2-yquVfl-zZmEXasIzbZ9siu8X_Fsko020OE/edit?usp=sharing):
