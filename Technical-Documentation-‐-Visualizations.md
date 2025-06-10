@@ -133,14 +133,8 @@ Contains details for indicators for performance overview table details in Zebra 
 ##  cases-program-event-tracker-overview-ids
 Contains details for indicators for performance overview table details in Zebra Events dashboard (from RTSL_ZEBRA_CASE program)
 
-##  alerts-program-event-tracker-overview-ids
-Contains details for indicators for performance overview table details in eIDSR Alerts dashboard (from RTSL_ZEBRA_ALERTS)
-
 ## suspected-cases-cases-program-indicators
 Contains indicators for map in event tracker page (program RTSL_ZEBRA_CASE)
-
-## alerts-program-event-tracker-overview-ids
-Contains indicators for overview cards in event tracker page (program RTSL_ZEBRA_ALERTS)
 
 ## cases-program-event-tracker-overview-ids
 Contains indicators for overview cards in event tracker page (program RTSL_ZEBRA_CASE)
