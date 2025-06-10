@@ -294,7 +294,7 @@ Here you can find an example without the `id` that you can check in datastore of
 ]
 ```
 
-* key `cases-alerts-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_ALERTS program). `disease`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup
+* key `suspected-cases-cases-program-indicators`: program indicators used in Event tracker map (RTSL_ZEBRA_CASE program). `disease`, `incidentStatus` and should be the code in the option set or `ALL` if apply to all and `null` if it does not apply, `id` is the id of the program indicator and name could appear in the map popup. `dataSource` is ND1 or ND2, or null if not apply
 
 Here you can find an example without the `id` that you can check in datastore of dev instance or in the excel of program indicators: 
 [example-cases-alerts-program-indicators.json](https://github.com/user-attachments/files/20584815/example-cases-alerts-program-indicators.json)
@@ -305,13 +305,15 @@ Here you can find an example without the `id` that you can check in datastore of
     "disease": "ALL",
     "id": "",
     "incidentStatus": "ALL",
-    "name": "Number of Cases"
+    "name": "Number of Cases",
+    "dataSource": null,
   },
   {
     "disease": "RTSL_ZEB_OS_DISEASE_ACUTE_RESPIRATORY",
     "id": "",
     "incidentStatus": null,
-    "name": "Number of Cases - Acute respiratory"
+    "name": "Number of Cases - Acute respiratory",
+    "dataSource": null,
   }
 ...
 ]
