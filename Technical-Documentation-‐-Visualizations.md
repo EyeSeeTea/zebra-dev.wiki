@@ -37,11 +37,11 @@ Troubleshooting:
 Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one. Also check all datastore configurations are ok.
 
 ## Map in Dashboard page - All public health events
-* Source of map data: the number of active events (TEIs) in the Zebra Alerts program but only the ones that are linked to a National event. Then this number of events would be displayed per province(like in prototype) and if the user drills down in a map then per district. To know TEIs in Zebra Alerts program is linked to a TEI in National Zebra program we need to map
+* Source of map data: the number of active and verified events (TEIs) in the Zebra Alerts program. Then this number of events would be displayed per province and if the user drills down in a map then per district.
 * Source IBS: check disease
-* When we filter in the Map in Dashboard page by a province, just show that part of the map with the number of active events (TEIs) in the Alerts program  in that province/district, and the rest in white/gray color
+* When we filter in the Map in Dashboard page by a province, just show that part of the map with the number of active and verified alerts (TEIs) in the Alerts program in that province/district.
 * There will be a filter in the top of the page to filter by repond/alert/watch, another by disease, another by province and another by date (based on enrollment date)
-* When choosing filter by province/district → source of map will be the number of active TEIs in Zebra Alerts program created in that org unit (province/district)
+* When choosing filter by province/district → source of map will be the number of active and verified alerts (TEIs) in Zebra Alerts program created in that org unit (province/district)
 * When you click on a province/district in map, you’ll have more info related to the # of events in that specific province/district (map popup): by incident status and inside this by disease the # of TEIs
 *  you can drill down/up in map to check districts
 
