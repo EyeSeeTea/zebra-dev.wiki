@@ -230,9 +230,8 @@ cd /home/znphi/zebra-dev/
 > RTSL_ZEB_LEG_EVENT_TRACKER_CASES
 
 3. Import maps or create if not available in core Maps app (not custom) the maps needed:
-> Event tracker Alerts: # of Cases (RTSL_ZEBRA_ALERTS program)
-
-![image](https://github.com/user-attachments/assets/a456f8b0-55b7-4b90-bb2e-84880d4ce195)
+> Event tracker Alerts: # of Cases (RTSL_ZEBRA_CASE program)
+![image](https://github.com/user-attachments/assets/e7fa2929-acfe-4a6c-bd4a-9be84ec83736)
 ![image](https://github.com/user-attachments/assets/4e21f555-4fa5-475e-8ef2-f29600b39c20)
 ![image](https://github.com/user-attachments/assets/debd164e-e1bd-4780-8dab-36ba51d88e22)
 
