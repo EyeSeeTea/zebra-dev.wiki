@@ -337,6 +337,7 @@ Here you can find an example without the `id` that you can check in datastore of
 
 > **Remove old verion in the instance and install `zebra-custom-maps-app.zip` (sometimes after this, you have to empty cache and hard reload in browser)**
 
+Troubleshooting:
 > Test in ZEBRA App if everything is well installed. If not check if you have all changes in `version-1.23.16-zebra` branch and if the `DHIS2_BASE_URL` is the correct one. Also check all datastore configurations are ok.
 
 # 4. DHIS Configurations
