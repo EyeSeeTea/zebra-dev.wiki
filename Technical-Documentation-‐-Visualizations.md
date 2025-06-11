@@ -65,7 +65,7 @@ map-config:
 * `programName`: the code of the program (Code of Alerts program)
 * `startDate`: the default start date to filter
 * `timeField`: The time field to base event aggregation on, in this case `ENROLLMENT_DATE`
-* `programIndicatorDatastoreKey`: the key in datastore to get program indicators needed (In Alerts Dashboard: `active-verified-alerts-program-indicators`)
+* `programIndicatorDatastoreKey`: the key in datastore to get program indicators needed (In Alerts Dashboard: `active-verified-alerts-program-indicators`. In Event Tracker Page: `suspected-cases-cases-program-indicators`)
 
 ## Map in Event tracker page - Districts affected 
 * Source of map data: number of suspected cases in Zebra Case program either broken down by data source (ND1/ND2) or total number (depending on the Cases Data Source: eIDSR Case Surveillance or User defined) but taking into account that the alerts (TEIs) used to calculate the total number of suspected cases should have the same confirmed disease that the disease outbreak event (TEI) in Zebra National program shown in the current page.
