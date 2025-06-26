@@ -54,8 +54,7 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 
 5. Setup metadata sync Scheduler
-> Download metadata-synchronization-server.zip: 
-[metadata-synchronization-server.zip](https://github.com/user-attachments/files/20517848/metadata-synchronization-server.zip)
+> Download metadata-synchronization-server.zip: https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases
 
 
 > Unzip metadata-synchronization-server.zip
