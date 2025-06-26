@@ -4,7 +4,7 @@ From an app point of view, the following steps need to be run on server instance
 Note : These steps should be done after the DHIS and metadata setup is done.
 
 # 1. Setup metadata sync 
-Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra instance. Install latest metadata sync app in EIDSR instance.
+Zebra uses Metadata Sync App to sync events between EIDSR instance and Zebra instance. Install latest metadata sync app in EIDSR instance. You can find latest realese here: https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases
 
 The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in Zebra instance. 
 
