@@ -65,6 +65,8 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > It can be executed with: `node index.js -c app-config.json`
 
+[nvm_node_supervisor_setup.md](https://github.com/user-attachments/files/20997830/nvm_node_supervisor_setup.md)
+
 > We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
 
 > Supervisor App:
@@ -149,17 +151,6 @@ Some commands of Supervisor App:
 > `sudo journalctl -u supervisor`
 
 Troubleshooting:
-> If the scheduler does not work check the node version (checked with v16.14.0 it works). If it is less tri to change the version with nvm.
-> To install nvm:
-
-> `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
-
-> `source ~/.bashrc`
-
-> `nvm --version`
-
-> To install node version: `nvm install 16.14.0`
-
 > To avoid certificate issues we need use `NODE_TLS_REJECT_UNAUTHORIZED=0` in the metadata scheduler script.
 
 # 2. Mapping Scheduler script setup
