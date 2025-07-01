@@ -231,7 +231,11 @@ Zebra uses an independent script to map Zebra Events Trackers to Alerts. This sc
 
 > `nvm use`
 
+nvm use will fail if the correct version is not installed. You need to install it as shown in the Troubleshooting explanation and locate its absolute path if you want to use it in a script that does not load the environment variables.
+
 > `yarn install`
+
+To use Yarn, we recommend installing it using NVM by running: `npm install -g yarn`
 
 > copy .env file with zebra credentials to zebra-dev folder (change VITE_DHIS2_BASE_URL and VITE_DHIS2_AUTH with correct credentials)
 This is only one example of the .env content:
@@ -251,17 +255,53 @@ Example:
 > You also can check the logs in ZEBRA_MAPPING_LOGGER program at National Org Unit level, or in the cron.log file.
 
 Troubleshooting:
-> If the scheduler does not work check the node version (checked with v16.14.0 it works). If it is less tri to change the version with nvm.
-> To install nvm:
+### Node Version Manager (nvm): Installing and Managing Node.js Versions
 
-> `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+The Mapping script in ZEBRA requires a compatible version of Node.js to run correctly. It has been verified to work with version `v18.19.0`. If your system uses an incompatible or older version, we recommend using **nvm (Node Version Manager)** to install and manage multiple Node.js versions easily and safely.
 
-> `source ~/.bashrc`
+#### Installing `nvm`
 
-> `nvm --version`
+Run the following command to install `nvm`:
 
-> To install node version: `nvm install 16.14.0`
->  If `nvm --version` does not work:
+```bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+```
+
+After installation, load `nvm` in your current shell session:
+
+```bash
+source ~/.bashrc
+```
+
+Verify the installation:
+
+```bash
+nvm --version
+```
+
+#### Installing a Specific Node.js Version
+
+To install the version required for the Scheduler:
+
+```bash
+nvm install 18.19.0
+```
+
+#### Using Node.js from `nvm`
+
+Since `nvm` does not install Node.js globally, the `node` binary may not be found by some services. To ensure the service uses the correct version of Node.js, you must reference the **absolute path** to the Node.js binary installed via `nvm`.
+
+To find the full path, run:
+
+```bash
+nvm which 18.19.0
+```
+
+For example, it might return:
+
+```
+/home/your-user/.nvm/versions/node/v18.19.0/bin/node
+```
 
 > This tells your shell where nvm is installed: `export NVM_DIR="$HOME/.nvm"` 
 > Load the nvm script if it exists: `[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"`
@@ -275,7 +315,6 @@ echo "[$(date)] Running mapping script" >> /home/znphi/zebra-dev/outbreak.log
 cd /home/znphi/zebra-dev/
 /root/.nvm/versions/node/v18.19.0/bin/yarn script-map-outbreak-to-alerts >> /home/znphi/zebra-dev/outbreak.log 2>&1
 ```
-
 
 # 3. Maps
 
