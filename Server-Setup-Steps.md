@@ -65,7 +65,74 @@ The current Zebra Dev instance is :https://metadata.eyeseetea.com/rsl-zebra240/
 
 > It can be executed with: `node index.js -c app-config.json`
 
-[nvm_node_supervisor_setup.md](https://github.com/user-attachments/files/20997830/nvm_node_supervisor_setup.md)
+### Node Version Manager (nvm): Installing and Managing Node.js Versions
+
+The metadata sync Scheduler requires a compatible version of Node.js to run correctly. It has been verified to work with version `v16.14.0`. If your system uses an incompatible or older version, we recommend using **nvm (Node Version Manager)** to install and manage multiple Node.js versions easily and safely.
+
+#### Installing `nvm`
+
+Run the following command to install `nvm`:
+
+```bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+```
+
+After installation, load `nvm` in your current shell session:
+
+```bash
+source ~/.bashrc
+```
+
+Verify the installation:
+
+```bash
+nvm --version
+```
+
+#### Installing a Specific Node.js Version
+
+To install the version required for the Scheduler:
+
+```bash
+nvm install 16.14.0
+```
+
+
+#### Using Node.js from `nvm` with Supervisor
+
+Since `nvm` does not install Node.js globally, the `node` binary may not be found by services like **Supervisor**. To ensure Supervisor uses the correct version of Node.js, you must reference the **absolute path** to the Node.js binary installed via `nvm`.
+
+To find the full path, run:
+
+```bash
+nvm which 16.14.0
+```
+
+For example, it might return:
+
+```
+/home/your-user/.nvm/versions/node/v16.14.0/bin/node
+```
+
+Then update your Supervisor configuration (`/etc/supervisor/conf.d/mdsync.conf`) to use this path:
+
+```ini
+[program:mdsync-server]
+directory=/path/to/metadata-synchronization-server
+command=/home/your-user/.nvm/versions/node/v16.14.0/bin/node index.js -c app-config.json
+autostart=true
+autorestart=true
+stdout_logfile=/path/to/metadata-synchronization-server/dev-stdout.log
+stderr_logfile=/path/to/metadata-synchronization-server/dev-stderr.log
+```
+
+Save the file and reload Supervisor:
+
+```bash
+sudo supervisorctl reload
+sudo supervisorctl status
+```
+
 
 > We need to ensure that the Scheduler auto-starts and is always running on the server. In order to achieve this, at EyeSeeTea we use the Supervisor app instances which run the Scheduler. If you already use this or some other app to achieve something similar, please add Scheduler to the list. If you need further assistance on configuring the Supervisor app, please let us know.
 
