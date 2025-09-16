@@ -15,6 +15,7 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 
 <img width="1038" height="862" alt="image" src="https://github.com/user-attachments/assets/5416acc5-329a-412c-be8a-d63b5d5b5429" />
 
+***
 
 2. Add instance settings
 > In the EIDSR Instance, go to Metadata Sync app
@@ -24,6 +25,8 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 The current Zebra PROD instance is: https://zebra.znphi.co.zm
 
 <img width="1042" height="623" alt="image" src="https://github.com/user-attachments/assets/f9ccedee-be5c-490d-9c95-127e19aaddb0" />
+
+***
 
 3. Add instance settings
 > In the EIDSR Instance, go to Metadata Sync app
@@ -77,6 +80,8 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 
 <img width="1617" height="637" alt="image" src="https://github.com/user-attachments/assets/4eaefa49-d636-4aa5-915a-e79b9957ac97" />
 
+***
+
 4. Create a Sync rule
 > In the EIDSR Instance, go to Metadata Sync app
 > Go to Events Sync --> Sync Rules 
@@ -126,7 +131,26 @@ The new environment should have the same metadata as the original environment.
 
 ***
 
-6. Setup metadata sync Scheduler
+6. Troubleshooting
+
+Q1:  The synchronization rule is failing
+Answer: Please check that the user has the correct permissions or if the connection of the instance is ok. Also, check that the data to be synchronised is correct and not corrupted in the source instance.
+
+Q2:  How can I change the scheduling time?
+Answer: Go to Events Sync > Sync Rules, go to the corresponding rule and in the step 9 you can change the cron expression
+
+Q3:  How can I disable the scheduling?
+Answer: Go to Events Sync > Sync Rules, click on the three dots of the corresponding rule and toggle scheduling.
+
+Q4:  How can I check the last executed time?
+Answer: Go to Events Sync > Sync Rules
+
+Q5: Why does it fail to click ‘TEST CONNECTION’ when I add a new instance?
+Answer: Check if the instance is in the CORS whitelist of eIDSR. Check if the URL and the username and password are correct.
+
+***
+
+7. Setup metadata sync Scheduler
 > Download metadata-synchronization-server.zip: https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases
 
 > Unzip metadata-synchronization-server.zip
