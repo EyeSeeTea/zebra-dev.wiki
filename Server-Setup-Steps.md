@@ -98,6 +98,8 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 
 <img width="727" height="612" alt="image" src="https://github.com/user-attachments/assets/82d9c854-ad46-42e8-b7d7-9a9c17d00980" />
 
+***
+
 5. Replicating Metadata Sync Setup in New Environment
 The new environment should have the same metadata as the original environment.
 
