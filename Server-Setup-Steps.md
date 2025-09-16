@@ -32,11 +32,50 @@ The current Zebra PROD instance is: https://zebra.znphi.co.zm
 
 > Select Zebra Instance and click on "Metadata Mapping"
 
-> You can manually map each program, program stage, TEA, Data Element, Option from EIDSR to Zebra OR
+> You can manually map each program, program stage, Tracked Entity Attribute, Options in Option sets and Org Units
 
-> The following json contains the mapping for dev. The ids of program, program stage, TEA, Data Element, Option should be same between dev and  UAT/Prod instances. Find the appropriate mapping key in datastore(metadata-synchronization > mappings-<MAPPING_ID>) and replace the json. To have the mapping key, at least map something in the Metadata Sync application to the corresponding instance, and then in the datastore look for the key in mappings (metadata-synchronization > mappings) so you can copy and paste this json in metadata-synchronization > mappings-<MAPPING_ID>
+To map the Options go to Global and select Options in the dropdown and select following Option sets in the dropdown to map their options to ZEBRA instance options:
+* PHEOC Status
+* Signal / Event Types
+* Verification Status
+* Agents/Syndrome names
+* IBS Alert Conditions 
 
-[mappings_ZEBRA-eIDSR.json](https://github.com/user-attachments/files/20625706/mappings_ZEBRA-eIDSR.json)
+To map the Organisation Units go to Organisation unit mapping and map every org unit to its corresponding org unit in Zebra.
+
+Now go to Program (events) mapping and select Tracker Program with Program Stages in the dropdown:
+* Map 00 Alert Notification -Tracker to RTSL_ZEBRA_ALERTS only Daily/Weekly Update
+* Map 16 Event Management Surveillance (EMS-EBS) to RTSL_ZEBRA_ALERTS only Weekly/Daily Update
+
+Lastly, select in the dropdown Tracker Entity Attribute (to TEI) and map the Tracked Entity Attributes:
+* Alert ID to Outbreak ID
+* Date Reported National to Date Notified
+* Detection date (District) to DAte detected
+* Disease/Condition/Event Notified to Alerts suspected Disease
+* IBS Disease/Condition/Event Notified to Alerts suspected Disease
+* EMS ID to EMS ID
+* Event Intervention by date to Date Responded
+* Event start date to DAte Emerged
+* IBS Date of detection to Date Detected
+* IBS Date of emergence to Date Emerged
+* IBS Date of intervention to Date Responded
+* IBS Date of notification to Date Notified
+* IBS National PHEOC Status to National Incident Status
+* IBS Verification Status to Verification Status
+* IBS Verified By to Alert Incident Manager Name
+* Signal/Event created by to Alert Incident Manager Name
+* Signal/Event verification status to Verification Status
+* Signal/event type to Event type
+* Date Reported National to Date Detected
+* Detection date (District) to Date Detected
+* Event Intervention by date to Date Responded
+* Event start date to Date Emerged
+* Agent/syndrome to Alert Suspected Disease (but only the Agent/Syndromes in ZEBRA, the rest to Unknown)
+* IBS Disease/Condition/Event Notified to Alert Suspected Disease (but only the Diseases in ZEBRA, the rest to Unknown)
+
+For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Daily/Weekly Update Program Stage:
+
+<img width="1845" height="870" alt="image" src="https://github.com/user-attachments/assets/d48dc7f0-5986-4740-9bcd-18304f392413" />
 
 
 4. Create a Sync rule
