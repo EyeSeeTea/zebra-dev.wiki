@@ -136,7 +136,7 @@ The new environment should have the same metadata as the original environment.
 
 Q1:  The synchronization rule is failing
 
-Answer: Please check that the user has the correct permissions or if the connection of the instance is ok. Also, check that the data to be synchronised is correct and not corrupted in the source instance.
+Answer: Please check that the user has the correct permissions or if the connection of the instance is ok. Also, check that the data to be synchronised is correct and not corrupted in the source instance. To get more information about the error you can run the sync rule with the inspector open in the network tab
 
 Q2:  How can I change the scheduling time?
 
