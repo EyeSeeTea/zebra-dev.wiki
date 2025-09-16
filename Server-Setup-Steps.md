@@ -11,8 +11,10 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 1. Instance white listing 
 > In the EIDSR Instance, go to system settings app
 > Go to "Access" menu on left nav bar
-> Add "https://metadata.eyeseetea.com" to the CORS whitelist
-> ![Screenshot 2024-11-27 at 10 44 58 AM](https://github.com/user-attachments/assets/1f7f1fc5-27c1-43bd-99aa-18b5f0912453)
+> Add "https://zebra.znphi.co.zm" to the CORS whitelist
+
+<img width="1038" height="862" alt="image" src="https://github.com/user-attachments/assets/5416acc5-329a-412c-be8a-d63b5d5b5429" />
+
 
 2. Add instance settings
 > In the EIDSR Instance, go to Metadata Sync app
