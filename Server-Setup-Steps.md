@@ -122,7 +122,7 @@ The new environment should have the same metadata as the original environment.
 * Create the rules-<RULE_ID> key and copy the rules-<RULE_ID> key from the environment you want to replicate to the rules-<RULE_ID> key in this new environment and save it.
 * Check in the app that everything is correct.
 
-
+***
 
 6. Setup metadata sync Scheduler
 > Download metadata-synchronization-server.zip: https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases
