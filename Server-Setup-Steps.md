@@ -35,7 +35,13 @@ The current Zebra PROD instance is: https://zebra.znphi.co.zm
 
 > Select Zebra Instance and click on "Metadata Mapping"
 
-> You can manually map each program, program stage, Tracked Entity Attribute, Options in Option sets and Org Units
+> You can manually map each program, program stage, Tracked Entity Attribute, Options in Option sets and Org Units.
+
+For that you can click on:
+
+<img width="256" height="131" alt="image" src="https://github.com/user-attachments/assets/3157f45c-f7d8-4e0b-b9df-050e4356b31e" />
+
+and select from the list the metadata item from zebra to map.
 
 To map the Options go to Global and select Options in the dropdown and select following Option sets in the dropdown to map their options to ZEBRA instance options:
 * PHEOC Status
