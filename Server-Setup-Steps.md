@@ -89,7 +89,14 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 <img width="869" height="804" alt="image" src="https://github.com/user-attachments/assets/caad833d-2bea-49e2-8e96-399d1e9a55ea" />
 
 
-* In Period choose Since last successful execution. Choose all TEIs, disable Sync all events and do not choose any as we only need to sync the attributes of each TEI. And in Scheduling enable it and set Frequency `0 0 */2 * * ?` (At 0 minutes past the hour, every 2 hours)
+* In Period choose Since last successful execution. And the other dropdowns choose Last updated date.
+
+<img width="727" height="612" alt="image" src="https://github.com/user-attachments/assets/8e1ca7f5-152c-49de-b393-74c3b99b7125" />
+
+* Choose all TEIs, disable Sync all events and do not choose any as we only need to sync the attributes of each TEI. 
+* And in Scheduling enable it and set Frequency `0 0 */2 * * ?` (At 0 minutes past the hour, every 2 hours)
+
+<img width="727" height="612" alt="image" src="https://github.com/user-attachments/assets/82d9c854-ad46-42e8-b7d7-9a9c17d00980" />
 
 > Check in datastore that contains something like this:
 > (metadata-synchronization > rules): 
