@@ -75,8 +75,7 @@ Lastly, select in the dropdown Tracker Entity Attribute (to TEI) and map the Tra
 
 For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Daily/Weekly Update Program Stage:
 
-<img width="1845" height="870" alt="image" src="https://github.com/user-attachments/assets/d48dc7f0-5986-4740-9bcd-18304f392413" />
-
+<img width="1600" height="757" alt="image" src="https://github.com/user-attachments/assets/e8b4df2e-4af4-4eb9-85c7-2b4ba4cb6ac2" />
 
 4. Create a Sync rule
 > In the EIDSR Instance, go to Metadata Sync app
