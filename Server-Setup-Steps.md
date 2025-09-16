@@ -106,6 +106,7 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 ***
 
 5. Replicating Metadata Sync Setup in New Environment
+
 The new environment should have the same metadata as the original environment.
 
 1- The first step is to install the app in the new environment and add the destination instance.
