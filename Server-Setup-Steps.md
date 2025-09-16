@@ -23,7 +23,7 @@ The EBS and IBS tracker programs in EIDSR instance is mapped to Zebra Alerts in 
 > Add Zebra instance settings, and click on TEST CONNECTION to know if you are properly connected to the instance. The following is the example for dev instance setup. Change the URL and credentials to UAT/Prod accordingly.
 The current Zebra PROD instance is: https://zebra.znphi.co.zm
 
-<img width="1845" height="616" alt="image" src="https://github.com/user-attachments/assets/100cb36b-bb10-4ac7-890d-eba0669fabeb" />
+<img width="41" height="41" alt="image" src="https://github.com/user-attachments/assets/89629ca9-a08e-42da-8511-0e06e501e5ef" />
 
 
 3. Add instance settings
