@@ -135,18 +135,23 @@ The new environment should have the same metadata as the original environment.
 6. Troubleshooting
 
 Q1:  The synchronization rule is failing
+
 Answer: Please check that the user has the correct permissions or if the connection of the instance is ok. Also, check that the data to be synchronised is correct and not corrupted in the source instance.
 
 Q2:  How can I change the scheduling time?
+
 Answer: Go to Events Sync > Sync Rules, go to the corresponding rule and in the step 9 you can change the cron expression
 
 Q3:  How can I disable the scheduling?
+
 Answer: Go to Events Sync > Sync Rules, click on the three dots of the corresponding rule and toggle scheduling.
 
 Q4:  How can I check the last executed time?
+
 Answer: Go to Events Sync > Sync Rules
 
 Q5: Why does it fail to click ‘TEST CONNECTION’ when I add a new instance?
+
 Answer: Check if the instance is in the CORS whitelist of eIDSR. Check if the URL and the username and password are correct.
 
 ***
