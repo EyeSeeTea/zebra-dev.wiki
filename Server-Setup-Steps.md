@@ -81,7 +81,15 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 > In the EIDSR Instance, go to Metadata Sync app
 > Go to Events Sync --> Sync Rules 
 > Add new sync rule
-> Fill in the steps of sync rule to sync EBS and IBS tracker programs. In organisation units choose all the districts (or choose all the organizations units where the alerts you want to sync are). In programs filter by Tracker Program with Program Stages and choose only 00 Alert Notification - Tracker and 16Event Management Surveillance (EMS-EBS) (or choose all programs where the alerts you want to sync are). In Period choose Since last successful execution. Choose all TEIs, disable Sync all events and do not choose any as we only need to sync the attributes of each TEI. And in Scheduling enable it and set Frequency `0 0 */2 * * ?` (At 0 minutes past the hour, every 2 hours)
+> Fill in the steps of sync rule to sync EBS and IBS tracker programs.
+
+* In organisation units step choose all the districts (or choose all the organizations units where the alerts you want to sync are).
+* In programs filter by Tracker Program with Program Stages and choose only 00 Alert Notification - Tracker and 16Event Management Surveillance (EMS-EBS) (or choose all programs where the alerts you want to sync are). 
+
+<img width="869" height="804" alt="image" src="https://github.com/user-attachments/assets/caad833d-2bea-49e2-8e96-399d1e9a55ea" />
+
+
+* In Period choose Since last successful execution. Choose all TEIs, disable Sync all events and do not choose any as we only need to sync the attributes of each TEI. And in Scheduling enable it and set Frequency `0 0 */2 * * ?` (At 0 minutes past the hour, every 2 hours)
 
 > Check in datastore that contains something like this:
 > (metadata-synchronization > rules): 
