@@ -101,23 +101,23 @@ For example 00 Alert Notification -Tracker mapped to RTSL_ZEBRA_ALERTS only Dail
 5. Replicating Metadata Sync Setup in New Environment
 The new environment should have the same metadata as the original environment.
 
-1. The first step is to install the app in the new environment and add the destination instance.
-2. Next is the mapping. Mapping takes a long time, but if you already have an environment with the mapping configured, you can copy the mapping from the data store.
-2.1. Go to the environment you want to replicate and go to datastore > to metadata-synchronization namespace  > instances key. Check the instance ID of the destination instance.
-2.2. Go to datastore > to metadata-synchronization namespace  > mappings key. Search for the instance ID to know the ID of the mapping. With this ID search for mappings-<MAPPING_ID> key.
-2.3. Now in the new environment, go to datastore > to metadata-synchronization namespace  > instances key. Here you can check the ID of the destination instance created in the first step.
-2.4. Create the mappings key in this new environment with this structure and change the ID of the owner to the ID of the instance created in the first step and save it.
+1- The first step is to install the app in the new environment and add the destination instance.
+2- Next is the mapping. Mapping takes a long time, but if you already have an environment with the mapping configured, you can copy the mapping from the data store.
+* Go to the environment you want to replicate and go to datastore > to metadata-synchronization namespace  > instances key. Check the instance ID of the destination instance.
+* Go to datastore > to metadata-synchronization namespace  > mappings key. Search for the instance ID to know the ID of the mapping. With this ID search for mappings-<MAPPING_ID> key.
+* Now in the new environment, go to datastore > to metadata-synchronization namespace  > instances key. Here you can check the ID of the destination instance created in the first step.
+* Create the mappings key in this new environment with this structure and change the ID of the owner to the ID of the instance created in the first step and save it.
 
 <img width="250" height="159" alt="image" src="https://github.com/user-attachments/assets/47bf2a1c-0ad6-489d-943b-8f20578c5e55" />
 
-2.5. Create the mappings-<MAPPING_ID> key and copy the mappings-<MAPPING_ID> key from the environment you want to replicate to the mappings-<MAPPING_ID> key in this new environment and save it.
-2.6. You can check in mappings in the app that everything is correct.
+*  Create the mappings-<MAPPING_ID> key and copy the mappings-<MAPPING_ID> key from the environment you want to replicate to the mappings-<MAPPING_ID> key in this new environment and save it.
+* You can check in mappings in the app that everything is correct.
 
-3. For sync rules you can also copy the configuration of the environment you want to replicate into the new environment in data store
-3.1. Go to the environment you want to replicate and go to datastore > to metadata-synchronization namespace  > rules key. Search for the rule you want to copy to know the ID of the rule (you can check it by name). Also search for the rules-<RULE_ID>
-3.2. Now in the new environment, go to datastore > to metadata-synchronization namespace  > rules key. Copy and add the rule from the other environment and change the targetInstances to add the ID of the destination instance created in the first step.
-3.3. Create the rules-<RULE_ID> key and copy the rules-<RULE_ID> key from the environment you want to replicate to the rules-<RULE_ID> key in this new environment and save it.
-3.4. Check in the app that everything is correct.
+3- For sync rules you can also copy the configuration of the environment you want to replicate into the new environment in data store
+* Go to the environment you want to replicate and go to datastore > to metadata-synchronization namespace  > rules key. Search for the rule you want to copy to know the ID of the rule (you can check it by name). Also search for the rules-<RULE_ID>
+* Now in the new environment, go to datastore > to metadata-synchronization namespace  > rules key. Copy and add the rule from the other environment and change the targetInstances to add the ID of the destination instance created in the first step.
+* Create the rules-<RULE_ID> key and copy the rules-<RULE_ID> key from the environment you want to replicate to the rules-<RULE_ID> key in this new environment and save it.
+* Check in the app that everything is correct.
 
 
 
