@@ -173,6 +173,18 @@ Answer: Check if the instance is in the CORS whitelist of eIDSR. Check if the UR
 
 > It can be executed with: `node index.js -c app-config.json`
 
+> If you already have an scheduler configured in the server:
+
+Find where the metadata-synchronization-server is currently located (should be inside a "metadata-synchronization-server" directory)
+
+Create a backup of the whole folder `tar -czf mdsync-server.prev.tar.gz metadata-synchronization-server`
+
+At the same level as where the metadata-synchronization-server folder is (not inside the folder itself), unzip the new version of the app `unzip metadata-synchronization-server.zip`. It will ask to overwrite the contents (do it)
+
+Locate the current mdsync process and kill it `ps -ef | awk '/[n]ode index.js -c app-config.json/ {system("kill "$2)}' `
+
+Wait a few seconds for supervisor to run it again. Confirm that is running with `ps -ef | grep '[n]ode index.js -c app-config.json' ` 
+
 ### Node Version Manager (nvm): Installing and Managing Node.js Versions
 
 The metadata sync Scheduler requires a compatible version of Node.js to run correctly. It has been verified to work with version `v16.14.0`. If your system uses an incompatible or older version, we recommend using **nvm (Node Version Manager)** to install and manage multiple Node.js versions easily and safely.
