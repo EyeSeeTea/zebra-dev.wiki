@@ -173,7 +173,7 @@ Answer: Check if the instance is in the CORS whitelist of eIDSR. Check if the UR
 
 > It can be executed with: `node index.js -c app-config.json`
 
-> If you already have an scheduler configured in the server:
+If you already have an scheduler configured in the server:
 
 Find where the metadata-synchronization-server is currently located (should be inside a "metadata-synchronization-server" directory)
 
